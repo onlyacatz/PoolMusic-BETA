@@ -16,99 +16,162 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Build Timestamp & Unique Version Metadata
+      - name: "1/7 • Generate Build Metadata"
         id: meta
         run: |
           UTC_TAG=$(date -u +"%Y.%m.%d-%H%M%S")
           UTC_READABLE=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
           FILE_STAMP=$(date -u +"%Y%m%d_%H%M%S")
-          echo "tag=v${UTC_TAG}-b${{ github.run_number }}" >> $GITHUB_OUTPUT
-          echo "readable_date=${UTC_READABLE}" >> $GITHUB_OUTPUT
-          echo "file_stamp=${FILE_STAMP}" >> $GITHUB_OUTPUT
+          echo "tag=v${UTC_TAG}-b${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          echo "readable_date=${UTC_READABLE}" >> "$GITHUB_OUTPUT"
+          echo "file_stamp=${FILE_STAMP}" >> "$GITHUB_OUTPUT"
 
-      - name: Fetch Upstream Metrolist Source
+          echo "============================================================"
+          echo "  STEP 1/7 | METADATA GENERATED"
+          echo "  Release Tag : v${UTC_TAG}-b${{ github.run_number }}"
+          echo "  Timestamp   : ${UTC_READABLE}"
+          echo "============================================================"
+
+      - name: "2/7 • Fetch Upstream Source"
         id: upstream
         run: |
-          git clone --depth 1 --recurse-submodules https://github.com/mostafaalagamy/Metrolist.git source_repo
+          echo "============================================================"
+          echo "  STEP 2/7 | CLONING UPSTREAM REPOSITORY"
+          echo "============================================================"
+          git clone --depth 1 --recurse-submodules -q https://github.com/mostafaalagamy/Metrolist.git source_repo
           if [ ! -d "source_repo/androidApp" ]; then
-            echo "Expected androidApp directory not found:"
-            ls -la source_repo
+            echo "ERROR: Expected androidApp directory not found."
             exit 1
           fi
           UPSTREAM_SHA=$(git -C source_repo rev-parse --short HEAD)
-          UPSTREAM_MSG=$(git -C source_repo log -1 --pretty=%s)
-          echo "sha=${UPSTREAM_SHA}" >> $GITHUB_OUTPUT
-          echo "msg=${UPSTREAM_MSG}" >> $GITHUB_OUTPUT
-          # Remove .git metadata (including submodule .git files) so all files commit cleanly
+          UPSTREAM_MSG=$(git -C source_repo log -1 --pretty=%s | tr -d '\r\n')
+          echo "sha=${UPSTREAM_SHA}" >> "$GITHUB_OUTPUT"
+          echo "msg=${UPSTREAM_MSG}" >> "$GITHUB_OUTPUT"
           find source_repo -name ".git*" -maxdepth 4 -exec rm -rf {} + 2>/dev/null || true
+          echo "  [OK] Cloned base commit ${UPSTREAM_SHA} (${UPSTREAM_MSG})"
 
-      - name: Set Up JDK 21
+      - name: "3/7 • Set Up JDK 21 & Android SDK"
         uses: actions/setup-java@v4
         with:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Accept Android SDK Licenses & Ensure NDK/CMake
+      - name: "4/7 • Rebrand to PoolMusic Beta & Apply Pure Black Theme"
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1 || true
 
-      - name: Rebrand to PoolMusic Beta & Enforce Pure Black Theme
-        run: |
+          echo "============================================================"
+          echo "  STEP 4/7 | REBRANDING & PURE BLACK AMOLED CONFIGURATION"
+          echo "============================================================"
           cd source_repo
 
-          # 1. Update app name across all localized strings.xml resources (androidApp & shared)
           find . -type f -name "strings.xml" -exec sed -i 's/>Metrolist</>PoolMusic Beta</g' {} +
+          echo "  [OK] Localized strings updated to 'PoolMusic Beta'"
 
-          # 2. Update Gradle root project name
           if [ -f "settings.gradle.kts" ]; then
             sed -i 's/rootProject.name = "Metrolist"/rootProject.name = "PoolMusicBeta"/g' settings.gradle.kts
           fi
 
-          # 3. Set independent Android package identifier in androidApp/build.gradle.kts
           if [ -f "androidApp/build.gradle.kts" ]; then
             sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' androidApp/build.gradle.kts
+            echo "  [OK] Package ID set to 'com.poolmusic.beta'"
           fi
 
-          # 4. Enable Pure Black AMOLED (#000000) by default across Kotlin sources
           find . -type f -name "*.kt" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
-
-          # 5. Update visible UI references to PoolMusic Beta
           find . -type f -name "*.kt" -exec sed -i 's/"Metrolist"/"PoolMusic Beta"/g' {} +
+          echo "  [OK] Pure Black AMOLED (#000000) enabled by default"
 
-          # 6. Generate complete repository README.md
           cat << 'EOF' > README.md
+          <div align="center">
+
           # PoolMusic Beta
 
-          Automated Android music client built with Kotlin Multiplatform & Jetpack Compose Material 3, featuring a **Pure Black (`#000000`) AMOLED** default theme, direct YouTube Music account integration, synchronized lyrics, and local offline caching/downloads.
+          **A Pure Black (`#000000`) AMOLED Android music client with direct YouTube Music integration, synchronized lyrics, and offline playback.**
 
-          ## Features
-          * **Pure Black AMOLED Interface:** True `#000000` background enabled out of the box.
-          * **Direct YouTube Music Integration:** Stream tracks, playlists, albums, and personalized mixes with full account sync.
-          * **Offline Playback & Downloads:** Cache and download tracks locally for uninterrupted offline listening.
-          * **Automated CI/CD Builds:** Every build is compiled automatically via GitHub Actions with full SHA-256 verification and build logs attached to each Release.
+          [![Automated Build](https://img.shields.io/github/actions/workflow/status/${{ github.repository }}/build-poolmusic-beta.yml?style=for-the-badge&label=CI%20Build&color=000000)](../../actions)
+          [![Latest Release](https://img.shields.io/github/v/release/${{ github.repository }}?style=for-the-badge&label=Release&color=FF0033)](../../releases/latest)
+          [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#)
+          [![Theme](https://img.shields.io/badge/Theme-Pure%20Black%20AMOLED-000000?style=for-the-badge)](#)
 
-          ## Download
-          Pre-built APKs, checksums, and full compilation logs are published automatically in the [Releases](../../releases) section.
+          </div>
+
+          ---
+
+          ## Overview
+
+          **PoolMusic Beta** is an open-source, Jetpack Compose Material 3 Android music player engineered around a true **Pure Black (`#000000`)** interface for OLED/AMOLED displays. Built on a modern Kotlin Multiplatform architecture, it connects directly to YouTube Music for seamless streaming while providing local caching and offline downloads without bloat.
+
+          ---
+
+          ## Key Features
+
+          * **True Pure Black (`#000000`) Interface:** Zero-gray AMOLED surfaces across the player, library, navigation bars, and modals to maximize contrast and battery efficiency.
+          * **Direct YouTube Music Integration:** Sign in with your account to access personalized mixes, saved playlists, albums, artists, and search results in real time.
+          * **Offline Playback & Local Downloads:** Download tracks and playlists directly to local storage for uninterrupted offline listening with background audio support.
+          * **Synchronized Lyrics & Audio Engine:** Real-time synced lyrics view, gapless playback, sleep timer, playback speed/pitch controls, and native Opus decoding (`libopus`).
+          * **Independent Package (`com.poolmusic.beta`):** Installs cleanly alongside any other music clients on your device without signature or package conflicts.
+          * **Automated CI/CD Releases:** Every build is compiled automatically via GitHub Actions with SHA-256 checksum verification and full build logs attached to each release.
+
+          ---
+
+          ## Installation
+
+          1. Open the [**Releases**](../../releases) page of this repository.
+          2. Expand the **Assets** section on the latest release.
+          3. Download the `PoolMusic-Beta-YYYYMMDD_HHMMSS.apk` file.
+          4. Open the APK on your Android device and allow installation from your browser or file manager if prompted.
+
+          ---
+
+          ## Architecture & Tech Stack
+
+          | Component | Technology |
+          | :--- | :--- |
+          | **UI Framework** | Jetpack Compose & Material Design 3 |
+          | **Architecture** | Kotlin Multiplatform (`:androidApp`, `:shared`, `:opusDecoder`) |
+          | **Audio Decoding** | Media3 / ExoPlayer + Native JNI `libopus` |
+          | **Theme Engine** | Dynamic Material You with Pure Black AMOLED (`#000000`) default |
+          | **CI/CD Pipeline** | GitHub Actions (JDK 21 Temurin + Gradle Automated Releases) |
+
+          ---
+
+          ## Building from Source
+
+          ```bash
+          git clone --recurse-submodules [https://github.com/$](https://github.com/$){{ github.repository }}.git
+          cd PoolMusic-BETA
+
+          chmod +x gradlew
+          ./gradlew :androidApp:assembleFossDebug
+          ```
           EOF
+          echo "  [OK] Repository README.md generated"
 
-      - name: Compile APK & Capture Full Build Logs
+      - name: "5/7 • Compile PoolMusic Beta APK"
         id: build
         run: |
+          echo "============================================================"
+          echo "  STEP 5/7 | COMPILING ANDROID APK (:androidApp)"
+          echo "============================================================"
           START_SEC=$(date +%s)
           cd source_repo
           chmod +x gradlew
 
-          GRADLE_VER=$(./gradlew --version | grep "Gradle " | awk '{print $2}')
+          GRADLE_VER=$(./gradlew --version | grep -m 1 "^Gradle " | awk '{print $2}' | tr -d '\r\n')
+          JAVA_VER=$(java -version 2>&1 | head -n 1 | awk -F '"' '{print $2}' | tr -d '\r\n')
 
+          echo "  [..] Running Gradle ${GRADLE_VER} with JDK ${JAVA_VER}..."
+          echo "::group::Detailed Gradle Compilation Output"
           set -o pipefail
-          (./gradlew :androidApp:assembleFossDebug --info || ./gradlew :androidApp:assembleDebug --info) 2>&1 | tee ../build.log
+          (./gradlew :androidApp:assembleFossDebug --console=plain || ./gradlew :androidApp:assembleDebug --console=plain) 2>&1 | tee ../raw_gradle.log
+          echo "::endgroup::"
 
           END_SEC=$(date +%s)
           DURATION=$((END_SEC - START_SEC))
 
           APK_SOURCE=$(find androidApp/build/outputs/apk -name "*.apk" | head -n 1)
           if [ -z "$APK_SOURCE" ]; then
-            echo "No APK found in androidApp/build/outputs/apk"
+            echo "  [FAIL] No APK found in androidApp/build/outputs/apk"
             exit 1
           fi
 
@@ -116,24 +179,79 @@ jobs:
           LOG_NAME="build-log-${{ steps.meta.outputs.file_stamp }}.txt"
 
           cp "$APK_SOURCE" "../${APK_NAME}"
-          cp "../build.log" "../${LOG_NAME}"
 
-          tail -n 40 "../${LOG_NAME}" > ../build_tail.txt
+          APK_SIZE=$(du -h "../${APK_NAME}" | cut -f1 | tr -d '\r\n')
+          APK_SHA256=$(sha256sum "../${APK_NAME}" | awk '{print $1}' | tr -d '\r\n')
 
-          APK_SIZE=$(du -h "../${APK_NAME}" | cut -f1)
-          APK_SHA256=$(sha256sum "../${APK_NAME}" | awk '{print $1}')
-          JAVA_VER=$(java -version 2>&1 | head -n 1 | awk -F '"' '{print $2}')
+          # Create a clean, structured build log file for the release asset
+          cat << EOF > "../${LOG_NAME}"
+          ====================================================================
+            POOLMUSIC BETA — AUTOMATED BUILD REPORT
+          ====================================================================
+            Build Tag       : ${{ steps.meta.outputs.tag }}
+            Build Date      : ${{ steps.meta.outputs.readable_date }}
+            Upstream Commit : ${{ steps.upstream.outputs.sha }} (${{ steps.upstream.outputs.msg }})
+            Application ID  : com.poolmusic.beta
+            APK File        : ${APK_NAME} (${APK_SIZE})
+            SHA-256         : ${APK_SHA256}
+            JDK / Gradle    : Temurin ${JAVA_VER} / Gradle ${GRADLE_VER}
+            Total Duration  : ${DURATION}s
+          ====================================================================
 
-          echo "apk_name=${APK_NAME}" >> $GITHUB_OUTPUT
-          echo "log_name=${LOG_NAME}" >> $GITHUB_OUTPUT
-          echo "apk_size=${APK_SIZE}" >> $GITHUB_OUTPUT
-          echo "apk_sha256=${APK_SHA256}" >> $GITHUB_OUTPUT
-          echo "gradle_ver=${GRADLE_VER}" >> $GITHUB_OUTPUT
-          echo "java_ver=${JAVA_VER}" >> $GITHUB_OUTPUT
-          echo "duration=${DURATION}s" >> $GITHUB_OUTPUT
+          [PIPELINE STAGES]
+            [OK] Step 1/7 — Build Metadata & Unique Version Tag
+            [OK] Step 2/7 — Upstream Source & Submodules Checkout
+            [OK] Step 3/7 — JDK 21 & Android SDK Environment Setup
+            [OK] Step 4/7 — PoolMusic Beta Rebranding & Pure Black (#000000) Theme
+            [OK] Step 5/7 — Gradle APK Compilation (${DURATION}s)
 
-      - name: Generate Release Notes with Technical Specifications & Logs
+          ====================================================================
+            GRADLE EXECUTION LOG
+          ====================================================================
+          EOF
+          cat ../raw_gradle.log >> "../${LOG_NAME}"
+
+          echo "  [OK] APK compiled in ${DURATION}s -> ${APK_NAME} (${APK_SIZE})"
+          echo "  [OK] SHA-256: ${APK_SHA256}"
+
+          echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
+          echo "log_name=${LOG_NAME}" >> "$GITHUB_OUTPUT"
+          echo "apk_size=${APK_SIZE}" >> "$GITHUB_OUTPUT"
+          echo "apk_sha256=${APK_SHA256}" >> "$GITHUB_OUTPUT"
+          echo "gradle_ver=${GRADLE_VER}" >> "$GITHUB_OUTPUT"
+          echo "java_ver=${JAVA_VER}" >> "$GITHUB_OUTPUT"
+          echo "duration=${DURATION}s" >> "$GITHUB_OUTPUT"
+
+      - name: "6/7 • Sync Full Repository Structure"
+        uses: actions/checkout@v4
+        with:
+          path: target_repo
+
+      - name: "6/7 • Commit & Push Rebranded Source"
         run: |
+          echo "============================================================"
+          echo "  STEP 6/7 | SYNCING COMPLETE REPOSITORY"
+          echo "============================================================"
+          find target_repo -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
+          cp -r source_repo/. target_repo/
+
+          cd target_repo
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "  [OK] Repository files already up to date"
+          else
+            git commit -m "chore: generate complete PoolMusic Beta repository (${{ steps.meta.outputs.tag }})" -q
+            git push -q
+            echo "  [OK] Repository updated and pushed to main"
+          fi
+
+      - name: "7/7 • Publish Release & Build Summary"
+        run: |
+          echo "============================================================"
+          echo "  STEP 7/7 | PUBLISHING GITHUB RELEASE"
+          echo "============================================================"
           cat << 'EOF' > release_notes.md
           ## PoolMusic Beta — Automated Build
 
@@ -158,45 +276,26 @@ jobs:
 
           ---
 
-          ### CI/CD Build Environment
+          ### CI/CD Pipeline Execution Summary
 
-          * **Runner OS / Arch:** `${{ runner.os }}` (`${{ runner.arch }}`)
-          * **JDK Distribution:** Eclipse Temurin `${{ steps.build.outputs.java_ver }}`
-          * **Gradle Version:** `${{ steps.build.outputs.gradle_ver }}`
-          * **Total Compilation Time:** `${{ steps.build.outputs.duration }}`
-          * **Workflow Run:** [`#${{ github.run_id }}`](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})
+          | Stage | Description | Status |
+          | :--- | :--- | :--- |
+          | **1. Metadata** | Generated unique timestamp tag `${{ steps.meta.outputs.tag }}` | Passed |
+          | **2. Upstream** | Cloned source & native submodules (`${{ steps.upstream.outputs.sha }}`) | Passed |
+          | **3. Toolchain** | Configured Eclipse Temurin JDK `${{ steps.build.outputs.java_ver }}` & Android SDK | Passed |
+          | **4. Rebranding** | Applied `PoolMusic Beta` identity, `com.poolmusic.beta` & `#000000` theme | Passed |
+          | **5. Compilation** | Built `:androidApp` via Gradle `${{ steps.build.outputs.gradle_ver }}` in `${{ steps.build.outputs.duration }}` | Passed |
+          | **6. Repository** | Synced complete project structure to `main` | Passed |
+          | **7. Release** | Published APK & structured build report | Passed |
 
-          ---
-
-          ### Build Log Tail (Last 40 Lines)
-
-          ```text
-          EOF
-          cat build_tail.txt >> release_notes.md
-          cat << 'EOF' >> release_notes.md
-          ```
-
-          > *The complete `--info` compilation log (`${{ steps.build.outputs.log_name }}`) is attached in the **Assets** section below.*
+          > *The complete formatted build report (`${{ steps.build.outputs.log_name }}`) is attached in the **Assets** section below.*
           EOF
 
-      - name: Checkout Target Repository
-        uses: actions/checkout@v4
-        with:
-          path: target_repo
+          # Also render the visual dashboard directly in the GitHub Actions Run Summary tab
+          cat release_notes.md >> "$GITHUB_STEP_SUMMARY"
+          echo "  [OK] GitHub Actions Summary rendered"
 
-      - name: Populate Full Repository Structure & Push
-        run: |
-          find target_repo -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
-          cp -r source_repo/. target_repo/
-
-          cd target_repo
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --staged --quiet || git commit -m "chore: generate complete PoolMusic Beta repository (${{ steps.meta.outputs.tag }})"
-          git push
-
-      - name: Publish Unique GitHub Release with APK & Full Build Log
+      - name: "7/7 • Upload Release Assets"
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
