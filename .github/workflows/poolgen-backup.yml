@@ -29,17 +29,22 @@ jobs:
       - name: Fetch Upstream Metrolist Source
         id: upstream
         run: |
-          git clone --depth 1 https://github.com/mostafaalagamy/Metrolist.git source_repo
+          git clone --depth 1 --recurse-submodules https://github.com/mostafaalagamy/Metrolist.git source_repo
+          if [ ! -d "source_repo/app" ]; then
+            echo "Directory structure in cloned repo:"
+            ls -la source_repo
+            exit 1
+          fi
           UPSTREAM_SHA=$(git -C source_repo rev-parse --short HEAD)
           UPSTREAM_MSG=$(git -C source_repo log -1 --pretty=%s)
           echo "sha=${UPSTREAM_SHA}" >> $GITHUB_OUTPUT
           echo "msg=${UPSTREAM_MSG}" >> $GITHUB_OUTPUT
           rm -rf source_repo/.git
 
-      - name: Set Up JDK 17
+      - name: Set Up JDK 21
         uses: actions/setup-java@v4
         with:
-          java-version: '17'
+          java-version: '21'
           distribution: 'temurin'
 
       - name: Accept Android SDK Licenses
@@ -49,20 +54,24 @@ jobs:
         run: |
           cd source_repo
 
-          # 1. Update app name across all localized strings.xml resources
-          find app/src/main/res -name "strings.xml" -exec sed -i 's/>Metrolist</>PoolMusic Beta</g' {} +
+          # 1. Update app name across all localized strings.xml resources safely
+          find . -type f -name "strings.xml" -exec sed -i 's/>Metrolist</>PoolMusic Beta</g' {} +
 
-          # 2. Update Gradle root project name
-          sed -i 's/rootProject.name = "Metrolist"/rootProject.name = "PoolMusicBeta"/g' settings.gradle.kts
+          # 2. Update Gradle root project name if settings.gradle.kts exists
+          if [ -f "settings.gradle.kts" ]; then
+            sed -i 's/rootProject.name = "Metrolist"/rootProject.name = "PoolMusicBeta"/g' settings.gradle.kts
+          fi
 
-          # 3. Set independent Android package identifier
-          sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' app/build.gradle.kts
+          # 3. Set independent Android package identifier in app/build.gradle.kts
+          if [ -f "app/build.gradle.kts" ]; then
+            sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' app/build.gradle.kts
+          fi
 
-          # 4. Enable Pure Black AMOLED (#000000) by default
-          find app/src/main/java -type f -name "*.kt" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
+          # 4. Enable Pure Black AMOLED (#000000) by default across Kotlin sources
+          find . -type f -name "*.kt" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
 
           # 5. Update visible UI references to PoolMusic Beta
-          find app/src/main/java -type f -name "*.kt" -exec sed -i 's/"Metrolist"/"PoolMusic Beta"/g' {} +
+          find . -type f -name "*.kt" -exec sed -i 's/"Metrolist"/"PoolMusic Beta"/g' {} +
 
           # 6. Generate complete repository README.md
           cat << 'EOF' > README.md
@@ -169,7 +178,6 @@ jobs:
 
       - name: Populate Full Repository Structure & Push
         run: |
-          # Preserve .github workflows and sync complete rebranded project structure
           find target_repo -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
           cp -r source_repo/. target_repo/
 
