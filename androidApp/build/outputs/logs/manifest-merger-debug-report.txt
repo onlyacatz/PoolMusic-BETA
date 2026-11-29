@@ -1,7 +1,7 @@
 -- Merging decision tree log ---
 application
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:77:5-634:19
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:77:5-634:19
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:77:5-634:19
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:77:5-634:19
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:28:5-81:19
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:28:5-81:19
 MERGED from [androidx.media3:media3-session:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/398f2af6e8474f99e54020f71a1f87d4/transformed/media3-session-1.12.0-beta01/AndroidManifest.xml:22:5-44:19
@@ -33,261 +33,261 @@ MERGED from [dev.rikka.shizuku:provider:13.1.5] /home/runner/.gradle/caches/9.8.
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.8.2/transforms/f94339003d88d272cb2af3f856d8dd0b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.8.2/transforms/f94339003d88d272cb2af3f856d8dd0b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
 	android:appCategory
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:80:9-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:80:9-36
 	tools:ignore
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:78:9-45
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:78:9-45
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:82:9-43
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:82:9-51
 	android:banner
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:81:9-43
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:81:9-43
 	android:networkSecurityConfig
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:89:9-69
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:89:9-69
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.19.1] /home/runner/.gradle/caches/9.8.2/transforms/1ff880dbadba89d7fc54bf9cd3c74baa/transformed/core-1.19.1/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:87:9-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:87:9-35
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:86:9-36
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:86:9-36
 	android:fullBackupContent
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:84:9-54
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:84:9-54
 	tools:targetApi
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:90:9-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:90:9-35
 	android:allowBackup
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:83:9-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:83:9-35
 	android:theme
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:91:9-56
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:91:9-56
 	android:enableOnBackInvokedCallback
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:88:9-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:88:9-51
 	android:dataExtractionRules
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:85:9-65
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:85:9-65
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:79:9-49
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:79:9-49
 provider#com.metrolist.android.playback.MediaArtworkProvider
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:96:9-100:54
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:96:9-100:54
 	android:authorities
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:98:13-65
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:98:13-65
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:99:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:99:13-36
 	tools:ignore
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:100:13-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:100:13-51
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:97:13-79
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:97:13-79
 provider#androidx.core.content.FileProvider
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:101:9-109:20
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:101:9-109:20
 	android:grantUriPermissions
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:105:13-47
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:105:13-47
 	android:authorities
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:103:13-64
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:103:13-64
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:104:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:104:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:102:13-62
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:102:13-62
 activity-alias#com.metrolist.android.MainActivityOriginal
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:243:9-259:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:243:9-259:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:245:13-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:245:13-35
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:248:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:248:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:246:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:246:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:249:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:249:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:247:13-47
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:247:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:244:13-49
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:244:13-49
 activity-alias#com.metrolist.android.MainActivityArcticHaze
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:261:9-277:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:261:9-277:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:263:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:263:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:266:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:266:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:264:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:264:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:267:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:267:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:265:13-59
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:265:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:262:13-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:262:13-51
 activity-alias#com.metrolist.android.MainActivityLavenderLeap
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:279:9-295:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:279:9-295:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:281:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:281:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:284:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:284:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:282:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:282:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:285:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:285:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:283:13-61
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:283:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:280:13-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:280:13-53
 activity-alias#com.metrolist.android.MainActivityMetromallow
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:297:9-313:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:297:9-313:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:299:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:299:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:302:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:302:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:300:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:300:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:303:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:303:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:301:13-59
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:301:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:298:13-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:298:13-52
 activity-alias#com.metrolist.android.MainActivityPrideSpecial
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:315:9-331:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:315:9-331:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:317:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:317:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:320:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:320:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:318:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:318:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:321:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:321:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:319:13-61
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:319:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:316:13-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:316:13-53
 activity-alias#com.metrolist.android.MainActivityDynamicBg
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:333:9-349:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:333:9-349:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:335:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:335:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:338:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:338:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:336:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:336:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:339:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:339:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:337:13-47
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:337:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:334:13-50
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:334:13-50
 activity-alias#com.metrolist.android.MainActivityKayeStatic
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:351:9-367:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:351:9-367:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:353:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:353:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:356:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:356:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:354:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:354:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:357:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:357:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:355:13-59
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:355:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:352:13-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:352:13-51
 activity-alias#com.metrolist.android.MainActivityZenithBlack
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:369:9-385:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:369:9-385:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:371:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:371:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:374:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:374:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:372:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:372:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:375:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:375:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:373:13-60
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:373:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:370:13-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:370:13-52
 activity-alias#com.metrolist.android.MainActivityZenithWhite
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:387:9-403:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:387:9-403:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:389:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:389:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:392:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:392:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:390:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:390:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:393:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:393:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:391:13-60
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:391:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:388:13-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:388:13-52
 activity-alias#com.metrolist.android.MainActivityGradient
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:405:9-421:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:405:9-421:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:407:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:407:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:410:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:410:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:408:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:408:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:411:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:411:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:409:13-56
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:409:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:406:13-49
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:406:13-49
 activity-alias#com.metrolist.android.MainActivityDefault
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:423:9-439:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:423:9-439:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:425:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:425:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:428:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:428:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:426:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:426:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:429:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:429:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:427:13-47
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:427:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:424:13-48
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:424:13-48
 activity-alias#com.metrolist.android.MainActivityDynamic
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:441:9-457:26
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:441:9-457:26
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:443:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:443:13-36
 	android:label
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:446:13-40
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:446:13-40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:444:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:444:13-36
 	android:targetActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:447:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:447:13-72
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:445:13-47
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:445:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:442:13-48
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:442:13-48
 provider#rikka.shizuku.ShizukuProvider
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:504:9-510:82
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:504:9-510:82
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:507:13-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:507:13-35
 	android:authorities
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:506:13-59
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:506:13-59
 	android:multiprocess
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:509:13-41
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:509:13-41
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:508:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:508:13-36
 	android:permission
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:510:13-79
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:510:13-79
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:505:13-57
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:505:13-57
 manifest
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:2:1-635:12
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:2:1-635:12
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:2:1-635:12
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:2:1-635:12
-MERGED from [:shared] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:2:1-7:12
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:2:1-635:12
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:2:1-635:12
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:2:1-635:12
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:2:1-635:12
+MERGED from [:shared] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.browser:browser:1.10.0] /home/runner/.gradle/caches/9.8.2/transforms/ea1666257ee715300294a73c0626d082/transformed/browser-1.10.0/AndroidManifest.xml:2:1-7:12
 MERGED from [io.insert-koin:koin-androidx-compose:4.3.0-Beta1] /home/runner/.gradle/caches/9.8.2/transforms/56b9af07e8cbc22f4305eeefc6e5f936/transformed/koin-androidx-compose-4.3.0-Beta1/AndroidManifest.xml:2:1-7:12
 MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.3.0-Beta1] /home/runner/.gradle/caches/9.8.2/transforms/f5f58b992e5d9a4bb9368e58ca4fd72a/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:2:1-7:12
@@ -304,7 +304,7 @@ MERGED from [io.coil-kt.coil3:coil-core-android:3.6.3] /home/runner/.gradle/cach
 MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/runner/.gradle/caches/9.8.2/transforms/380860a53dcfa88aff575a8b4aea8512/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.appcompat:appcompat:1.7.1] /home/runner/.gradle/caches/9.8.2/transforms/60769d930a698cef2f23223da865bd1d/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:17:1-83:12
-MERGED from [:opusDecoder] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:opusDecoder] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.media3:media3-inspector:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/2c710de7e0bde3099cb5a63d945aef5d/transformed/media3-inspector-1.12.0-beta01/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.media3:media3-exoplayer-hls:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/c780fea5d8369d204c93a2a72416882b/transformed/media3-exoplayer-hls-1.12.0-beta01/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.media3:media3-exoplayer:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/bdc02e9675270d8681e2bbc788eba155/transformed/media3-exoplayer-1.12.0-beta01/AndroidManifest.xml:17:1-25:12
@@ -444,69 +444,69 @@ MERGED from [androidx.annotation:annotation-experimental:1.5.1] /home/runner/.gr
 MERGED from [com.materialkolor:material-color-utilities-android:6.0.0] /home/runner/.gradle/caches/9.8.2/transforms/f1095391d856d46bda384cc85672f4a0/transformed/material-color-utilities/AndroidManifest.xml:2:1-7:12
 MERGED from [dev.rikka.shizuku:aidl:13.1.5] /home/runner/.gradle/caches/9.8.2/transforms/8a34d512eeb973ecc12479d3cd9f4e47/transformed/aidl-13.1.5/AndroidManifest.xml:2:1-7:12
 	package
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
 	android:versionName
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
 	xmlns:tools
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:3:5-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
 	xmlns:android
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:2:11-69
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:2:11-69
 uses-feature#android.software.leanback
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:5:5-7:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:5:5-7:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:7:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:7:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:6:9-49
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:6:9-49
 uses-feature#android.hardware.touchscreen
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:8:5-10:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:8:5-10:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:10:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:10:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:9:9-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:9:9-52
 uses-feature#android.hardware.wifi
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:11:5-13:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:11:5-13:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:13:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:13:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:12:9-45
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:12:9-45
 uses-feature#android.hardware.microphone
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:14:5-16:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:14:5-16:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:16:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:16:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:15:9-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:15:9-51
 uses-feature#android.hardware.bluetooth
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:17:5-19:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:17:5-19:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:19:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:19:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:18:9-50
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:18:9-50
 uses-feature#android.hardware.bluetooth_le
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:20:5-22:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:20:5-22:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:22:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:22:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:21:9-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:21:9-53
 uses-feature#android.hardware.type.automotive
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:23:5-25:36
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:23:5-25:36
 	android:required
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:25:9-33
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:25:9-33
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:24:9-56
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:24:9-56
 uses-permission#android.permission.INTERNET
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:27:5-67
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:27:5-67
 MERGED from [com.squareup.okhttp3:okhttp-android:5.5.1] /home/runner/.gradle/caches/9.8.2/transforms/f09512578036a3f38a254e9e38bd864a/transformed/okhttp/AndroidManifest.xml:8:5-67
 MERGED from [com.squareup.okhttp3:okhttp-android:5.5.1] /home/runner/.gradle/caches/9.8.2/transforms/f09512578036a3f38a254e9e38bd864a/transformed/okhttp/AndroidManifest.xml:8:5-67
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:27:22-64
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:27:22-64
 uses-permission#android.permission.DETECT_SCREEN_CAPTURE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:28:5-80
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:28:5-80
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:28:22-77
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:28:22-77
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:29:5-79
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:29:5-79
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:24:5-79
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:24:5-79
 MERGED from [androidx.media3:media3-exoplayer:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/bdc02e9675270d8681e2bbc788eba155/transformed/media3-exoplayer-1.12.0-beta01/AndroidManifest.xml:22:5-79
@@ -514,513 +514,513 @@ MERGED from [androidx.media3:media3-exoplayer:1.12.0-beta01] /home/runner/.gradl
 MERGED from [androidx.media3:media3-common:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/ff99a53943c7eed0be2f2733ba876eba/transformed/media3-common-1.12.0-beta01/AndroidManifest.xml:22:5-79
 MERGED from [androidx.media3:media3-common:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/ff99a53943c7eed0be2f2733ba876eba/transformed/media3-common-1.12.0-beta01/AndroidManifest.xml:22:5-79
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:29:22-76
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:29:22-76
 uses-permission#android.permission.ACCESS_WIFI_STATE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:30:5-76
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:30:5-76
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:30:22-73
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:30:22-73
 uses-permission#android.permission.CHANGE_WIFI_MULTICAST_STATE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:31:5-86
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:31:5-86
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:31:22-83
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:31:22-83
 uses-permission#android.permission.ACCESS_LOCAL_NETWORK
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:32:5-79
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:32:5-79
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:32:22-76
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:32:22-76
 uses-permission#android.permission.FOREGROUND_SERVICE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:33:5-35:51
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:33:5-35:51
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:26:5-77
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:26:5-77
 	tools:ignore
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:35:9-48
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:35:9-48
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:34:9-61
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:34:9-61
 uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:36:5-92
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:36:5-92
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:36:22-89
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:36:22-89
 uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:37:5-87
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:37:5-87
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:37:22-84
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:37:22-84
 uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:38:5-88
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:38:5-88
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:38:22-85
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:38:22-85
 uses-permission#android.permission.POST_NOTIFICATIONS
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:39:5-77
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:39:5-77
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:39:22-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:39:22-74
 uses-permission#android.permission.POST_PROMOTED_NOTIFICATIONS
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:40:5-86
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:40:5-86
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:40:22-83
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:40:22-83
 uses-permission#android.permission.WAKE_LOCK
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:41:5-68
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:41:5-68
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:23:5-68
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:23:5-68
 MERGED from [androidx.media3:media3-exoplayer:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/bdc02e9675270d8681e2bbc788eba155/transformed/media3-exoplayer-1.12.0-beta01/AndroidManifest.xml:23:5-68
 MERGED from [androidx.media3:media3-exoplayer:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/bdc02e9675270d8681e2bbc788eba155/transformed/media3-exoplayer-1.12.0-beta01/AndroidManifest.xml:23:5-68
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:41:22-65
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:41:22-65
 uses-permission#android.permission.BLUETOOTH
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:42:5-95
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:42:5-95
 	android:maxSdkVersion
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:42:66-92
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:42:66-92
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:42:22-65
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:42:22-65
 uses-permission#android.permission.BLUETOOTH_CONNECT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:43:5-76
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:43:5-76
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:43:22-73
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:43:22-73
 uses-permission#android.permission.BLUETOOTH_ADMIN
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:44:5-101
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:44:5-101
 	android:maxSdkVersion
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:44:72-98
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:44:72-98
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:44:22-71
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:44:22-71
 uses-permission#android.permission.BLUETOOTH_SCAN
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:45:5-48:31
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:45:5-48:31
 	android:usesPermissionFlags
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:47:9-55
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:47:9-55
 	tools:targetApi
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:48:9-28
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:48:9-28
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:46:9-57
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:46:9-57
 uses-permission#android.permission.ACCESS_FINE_LOCATION
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:49:5-106
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:49:5-106
 	android:maxSdkVersion
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:49:77-103
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:49:77-103
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:49:22-76
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:49:22-76
 uses-permission#android.permission.VIBRATE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:50:5-66
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:50:5-66
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:50:22-63
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:50:22-63
 uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:51:5-53:38
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:51:5-53:38
 	android:maxSdkVersion
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:53:9-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:53:9-35
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:52:9-65
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:52:9-65
 uses-permission#android.permission.RECORD_AUDIO
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:54:5-71
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:54:5-71
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:54:22-68
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:54:22-68
 uses-permission#android.permission.REQUEST_INSTALL_PACKAGES
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:56:5-58:55
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:56:5-58:55
 	tools:ignore
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:58:9-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:58:9-52
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:57:9-67
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:57:9-67
 uses-permission#android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:60:5-94
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:60:5-94
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:60:22-91
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:60:22-91
 queries
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:62:5-74:15
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:62:5-74:15
 provider#androidx.car.app.connection
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:63:9-71
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:63:9-71
 	android:authorities
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:63:19-68
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:63:19-68
 intent#action:name:android.support.customtabs.action.CustomTabsService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:64:9-66:18
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:64:9-66:18
 action#android.support.customtabs.action.CustomTabsService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:65:13-90
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:65:13-90
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:65:21-87
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:65:21-87
 intent#action:name:android.intent.action.VIEW+data:scheme:discord
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:67:9-70:18
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:67:9-70:18
 action#android.intent.action.VIEW
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:68:13-65
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:68:13-65
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:68:21-62
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:68:21-62
 data
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:69:13-46
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:69:13-46
 	android:host
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:151:23-50
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:151:23-50
 	android:scheme
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:69:19-43
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:69:19-43
 	android:mimeType
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:225:23-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:225:23-52
 	android:pathPrefix
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:152:23-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:152:23-51
 intent#action:name:android.media.action.DISPLAY_AUDIO_EFFECT_CONTROL_PANEL
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:71:9-73:18
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:71:9-73:18
 action#android.media.action.DISPLAY_AUDIO_EFFECT_CONTROL_PANEL
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:72:13-94
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:72:13-94
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:72:21-91
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:72:21-91
 meta-data#com.google.android.gms.car.application
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:92:9-94:59
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:92:9-94:59
 	android:resource
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:94:13-56
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:94:13-56
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:93:13-66
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:93:13-66
 meta-data#android.support.FILE_PROVIDER_PATHS
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:106:13-108:63
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:106:13-108:63
 	android:resource
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:108:17-60
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:108:17-60
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:107:17-67
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:107:17-67
 meta-data#com.android.automotive
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:110:9-112:59
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:110:9-112:59
 	android:resource
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:112:13-56
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:112:13-56
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:111:13-50
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:111:13-50
 activity#com.metrolist.android.MainActivity
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:114:9-231:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:114:9-231:20
 	android:launchMode
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:117:13-44
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:117:13-44
 	android:windowSoftInputMode
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:121:13-55
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:121:13-55
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:116:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:116:13-36
 	android:supportsPictureInPicture
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:119:13-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:119:13-52
 	android:resizeableActivity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:118:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:118:13-46
 	android:configChanges
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:120:13-91
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:120:13-91
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:115:13-62
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:115:13-62
 intent-filter#action:name:android.intent.action.APPLICATION_PREFERENCES+category:name:android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:122:13-125:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:122:13-125:29
 action#android.intent.action.APPLICATION_PREFERENCES
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:123:17-88
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:123:17-88
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:123:25-85
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:123:25-85
 category#android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:124:17-76
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:124:17-76
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:124:27-73
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:124:27-73
 intent-filter#action:name:com.metrolist.music.action.SEARCH+category:name:android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:126:13-129:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:126:13-129:29
 action#com.metrolist.music.action.SEARCH
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:127:17-76
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:127:17-76
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:127:25-73
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:127:25-73
 intent-filter#action:name:com.metrolist.music.action.LIBRARY+category:name:android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:131:13-134:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:131:13-134:29
 action#com.metrolist.music.action.LIBRARY
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:132:17-77
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:132:17-77
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:132:25-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:132:25-74
 intent-filter#action:name:android.media.action.MEDIA_PLAY_FROM_SEARCH+category:name:android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:136:13-139:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:136:13-139:29
 action#android.media.action.MEDIA_PLAY_FROM_SEARCH
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:137:17-86
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:137:17-86
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:137:25-83
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:137:25-83
 intent-filter#action:name:android.intent.action.MUSIC_PLAYER+category:name:android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:141:13-144:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:141:13-144:29
 action#android.intent.action.MUSIC_PLAYER
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:142:17-77
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:142:17-77
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:142:25-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:142:25-74
 intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:metrolist.cc+data:pathPrefix:/album/+data:pathPrefix:/artist/+data:pathPrefix:/browse/+data:pathPrefix:/channel/+data:pathPrefix:/listen+data:pathPrefix:/party+data:pathPrefix:/playlist+data:pathPrefix:/watch+data:scheme:https
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:146:13-160:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:146:13-160:29
 	android:autoVerify
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:146:28-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:146:28-53
 category#android.intent.category.BROWSABLE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:149:17-78
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:149:17-78
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:149:27-75
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:149:27-75
 intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:listen-together+data:scheme:metrolist
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:162:13-167:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:162:13-167:29
 intent-filter#action:name:android.intent.action.VIEW+action:name:android.nfc.action.NDEF_DISCOVERED+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:m.youtube.com+data:host:music.youtube.com+data:host:www.youtube.com+data:host:youtube.com+data:pathPrefix:/browse/+data:pathPrefix:/c/+data:pathPrefix:/channel/+data:pathPrefix:/embed/+data:pathPrefix:/live/+data:pathPrefix:/playlist+data:pathPrefix:/search+data:pathPrefix:/user/+data:pathPrefix:/v/+data:pathPrefix:/watch+data:scheme:http+data:scheme:https
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:169:13-190:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:169:13-190:29
 	android:autoVerify
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:169:28-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:169:28-53
 action#android.nfc.action.NDEF_DISCOVERED
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:171:17-77
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:171:17-77
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:171:25-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:171:25-74
 intent-filter#action:name:android.intent.action.VIEW+action:name:android.nfc.action.NDEF_DISCOVERED+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:youtu.be+data:pathPrefix:/+data:scheme:http+data:scheme:https
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:192:13-201:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:192:13-201:29
 	android:autoVerify
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:192:28-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:192:28-53
 intent-filter#action:name:android.intent.action.VIEW+action:name:android.nfc.action.NDEF_DISCOVERED+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:metrolist+data:scheme:vnd.youtube+data:scheme:vnd.youtube.launch
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:203:13-211:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:203:13-211:29
 intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:discord+data:pathPrefix:/callback+data:scheme:metrolist-auth
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:213:13-220:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:213:13-220:29
 intent-filter#action:name:android.intent.action.SEND+category:name:android.intent.category.DEFAULT+data:mimeType:text/plain
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:222:13-226:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:222:13-226:29
 action#android.intent.action.SEND
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:223:17-69
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:223:17-69
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:223:25-66
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:223:25-66
 meta-data#android.app.shortcuts
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:228:13-230:53
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:228:13-230:53
 	android:resource
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:230:17-50
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:230:17-50
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:229:17-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:229:17-53
 activity#com.metrolist.android.backup.RestoreRestartActivity
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:233:9-241:75
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:233:9-241:75
 	android:process
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:239:13-47
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:239:13-47
 	android:excludeFromRecents
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:235:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:235:13-46
 	android:noHistory
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:238:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:238:13-37
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:236:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:236:13-37
 	android:theme
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:241:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:241:13-72
 	android:finishOnTaskLaunch
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:237:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:237:13-46
 	android:taskAffinity
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:240:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:240:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:234:13-79
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:234:13-79
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.APP_MUSIC+category:name:android.intent.category.LAUNCHER+category:name:android.intent.category.LEANBACK_LAUNCHER
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:250:13-255:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:250:13-255:29
 action#android.intent.action.MAIN
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:251:17-69
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:251:17-69
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:251:25-66
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:251:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:252:17-77
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:252:17-77
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:252:27-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:252:27-74
 category#android.intent.category.APP_MUSIC
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:253:17-78
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:253:17-78
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:253:27-75
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:253:27-75
 category#android.intent.category.LEANBACK_LAUNCHER
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:254:17-86
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:254:17-86
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:254:27-83
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:254:27-83
 service#com.metrolist.shared.youtube.playback.PoTokenService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:459:9-462:42
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:459:9-462:42
 	android:process
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:462:13-39
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:462:13-39
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:461:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:461:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:460:13-80
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:460:13-80
 service#com.metrolist.android.playlistimport.AndroidPlaylistImportService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:464:9-468:44
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:464:9-468:44
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:466:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:466:13-37
 	android:stopWithTask
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:468:13-41
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:468:13-41
 	android:foregroundServiceType
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:467:13-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:467:13-53
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:465:13-93
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:465:13-93
 service#com.metrolist.android.playback.DownloadService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:470:9-474:44
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:470:9-474:44
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:472:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:472:13-37
 	android:stopWithTask
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:474:13-41
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:474:13-41
 	android:foregroundServiceType
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:473:13-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:473:13-53
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:471:13-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:471:13-74
 service#com.metrolist.android.playback.MusicService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:476:9-486:19
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:476:9-486:19
 	android:enabled
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:478:13-35
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:478:13-35
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:479:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:479:13-36
 	tools:ignore
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:481:13-43
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:481:13-43
 	android:foregroundServiceType
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:480:13-58
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:480:13-58
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:477:13-71
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:477:13-71
 intent-filter#action:name:android.media.browse.MediaBrowserService+action:name:androidx.media3.session.MediaLibraryService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:482:13-485:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:482:13-485:29
 action#androidx.media3.session.MediaLibraryService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:483:17-86
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:483:17-86
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:483:25-83
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:483:25-83
 action#android.media.browse.MediaBrowserService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:484:17-83
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:484:17-83
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:484:25-80
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:484:25-80
 receiver#com.metrolist.android.listentogether.ListenTogetherNotificationReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:488:9-490:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:488:9-490:40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:490:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:490:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:489:13-99
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:489:13-99
 receiver#com.metrolist.android.playback.DownloadNotificationReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:492:9-494:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:492:9-494:40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:494:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:494:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:493:13-87
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:493:13-87
 receiver#com.metrolist.android.update.CrashUpdateInstallReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:496:9-499:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:496:9-499:40
 	android:process
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:498:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:498:13-37
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:499:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:499:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:497:13-83
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:497:13-83
 receiver#com.metrolist.android.update.UpdateInstallReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:500:9-502:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:500:9-502:40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:502:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:502:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:501:13-78
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:501:13-78
 receiver#com.metrolist.android.widget.MusicWidgetReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:512:9-523:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:512:9-523:20
 	android:label
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:515:13-56
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:515:13-56
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:514:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:514:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:513:13-76
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:513:13-76
 intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:516:13-518:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:516:13-518:29
 action#android.appwidget.action.APPWIDGET_UPDATE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:517:17-84
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:517:17-84
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:517:25-81
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:517:25-81
 meta-data#android.appwidget.provider
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:520:13-522:61
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:520:13-522:61
 	android:resource
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:522:17-58
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:522:17-58
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:521:17-58
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:521:17-58
 receiver#com.metrolist.android.widget.ExpressiveWidgetReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:525:9-536:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:525:9-536:20
 	android:label
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:528:13-61
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:528:13-61
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:527:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:527:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:526:13-81
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:526:13-81
 receiver#com.metrolist.android.widget.PlaylistWidgetReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:538:9-549:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:538:9-549:20
 	android:label
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:541:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:541:13-46
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:540:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:540:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:539:13-79
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:539:13-79
 receiver#com.metrolist.android.widget.TurntableWidgetReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:551:9-562:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:551:9-562:20
 	android:label
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:554:13-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:554:13-53
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:553:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:553:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:552:13-80
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:552:13-80
 receiver#com.metrolist.android.widget.RecognizerWidgetReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:564:9-575:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:564:9-575:20
 	android:label
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:567:13-59
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:567:13-59
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:566:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:566:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:565:13-81
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:565:13-81
 service#com.metrolist.android.recognition.RecognitionWidgetService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:577:9-580:58
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:577:9-580:58
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:579:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:579:13-37
 	android:foregroundServiceType
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:580:13-55
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:580:13-55
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:578:13-86
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:578:13-86
 activity#com.metrolist.android.recognition.RecognitionLaunchActivity
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:582:9-588:75
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:582:9-588:75
 	android:excludeFromRecents
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:584:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:584:13-46
 	android:launchMode
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:586:13-44
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:586:13-44
 	android:noHistory
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:587:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:587:13-37
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:585:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:585:13-37
 	android:theme
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:588:13-72
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:588:13-72
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:583:13-87
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:583:13-87
 service#com.metrolist.android.quicksettings.MusicRecognizerTileService
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:590:9-602:19
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:590:9-602:19
 	android:label
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:594:13-52
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:594:13-52
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:592:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:592:13-36
 	android:permission
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:595:13-77
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:595:13-77
 	android:icon
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:593:13-51
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:593:13-51
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:591:13-90
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:591:13-90
 intent-filter#action:name:android.service.quicksettings.action.QS_TILE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:596:13-598:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:596:13-598:29
 action#android.service.quicksettings.action.QS_TILE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:597:17-87
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:597:17-87
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:597:25-84
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:597:25-84
 meta-data#android.service.quicksettings.ACTIVE_TILE
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:599:13-601:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:599:13-601:40
 	android:value
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:601:17-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:601:17-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:600:17-73
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:600:17-73
 receiver#com.metrolist.android.widget.WidgetActionReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:604:9-606:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:604:9-606:40
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:606:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:606:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:605:13-77
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:605:13-77
 activity#com.metrolist.android.ui.screens.CrashActivity
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:608:9-612:40
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:608:9-612:40
 	android:process
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:612:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:612:13-37
 	android:excludeFromRecents
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:611:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:611:13-46
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:610:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:610:13-37
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:609:13-53
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:609:13-53
 activity#com.metrolist.android.ui.screens.CrashLogsActivity
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:614:9-625:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:614:9-625:20
 	android:process
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:620:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:620:13-37
 	android:excludeFromRecents
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:617:13-46
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:617:13-46
 	android:noHistory
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:618:13-37
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:618:13-37
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:616:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:616:13-36
 	android:theme
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:619:13-59
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:619:13-59
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:615:13-57
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:615:13-57
 intent-filter#action:name:com.metrolist.music.action.CRASH_LOGS+category:name:android.intent.category.DEFAULT
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:621:13-624:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:621:13-624:29
 action#com.metrolist.music.action.CRASH_LOGS
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:622:17-80
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:622:17-80
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:622:25-77
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:622:25-77
 receiver#androidx.media3.session.MediaButtonReceiver
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:627:9-633:20
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:627:9-633:20
 	android:exported
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:629:13-36
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:629:13-36
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:628:13-71
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:628:13-71
 intent-filter#action:name:android.intent.action.MEDIA_BUTTON
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:630:13-632:29
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:630:13-632:29
 action#android.intent.action.MEDIA_BUTTON
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:631:17-77
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:631:17-77
 	android:name
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml:631:25-74
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml:631:25-74
 uses-sdk
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
-MERGED from [:shared] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
-MERGED from [:shared] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
+MERGED from [:shared] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/merged_manifest/androidMain/processAndroidMainManifest/AndroidManifest.xml:5:5-44
 MERGED from [androidx.browser:browser:1.10.0] /home/runner/.gradle/caches/9.8.2/transforms/ea1666257ee715300294a73c0626d082/transformed/browser-1.10.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.browser:browser:1.10.0] /home/runner/.gradle/caches/9.8.2/transforms/ea1666257ee715300294a73c0626d082/transformed/browser-1.10.0/AndroidManifest.xml:5:5-44
 MERGED from [io.insert-koin:koin-androidx-compose:4.3.0-Beta1] /home/runner/.gradle/caches/9.8.2/transforms/56b9af07e8cbc22f4305eeefc6e5f936/transformed/koin-androidx-compose-4.3.0-Beta1/AndroidManifest.xml:5:5-44
@@ -1053,8 +1053,8 @@ MERGED from [androidx.appcompat:appcompat:1.7.1] /home/runner/.gradle/caches/9.8
 MERGED from [androidx.appcompat:appcompat:1.7.1] /home/runner/.gradle/caches/9.8.2/transforms/60769d930a698cef2f23223da865bd1d/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:21:5-44
 MERGED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:21:5-44
-MERGED from [:opusDecoder] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
-MERGED from [:opusDecoder] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:opusDecoder] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:opusDecoder] /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
 MERGED from [androidx.media3:media3-inspector:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/2c710de7e0bde3099cb5a63d945aef5d/transformed/media3-inspector-1.12.0-beta01/AndroidManifest.xml:20:5-44
 MERGED from [androidx.media3:media3-inspector:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/2c710de7e0bde3099cb5a63d945aef5d/transformed/media3-inspector-1.12.0-beta01/AndroidManifest.xml:20:5-44
 MERGED from [androidx.media3:media3-exoplayer-hls:1.12.0-beta01] /home/runner/.gradle/caches/9.8.2/transforms/c780fea5d8369d204c93a2a72416882b/transformed/media3-exoplayer-hls-1.12.0-beta01/AndroidManifest.xml:20:5-44
@@ -1332,9 +1332,9 @@ MERGED from [com.materialkolor:material-color-utilities-android:6.0.0] /home/run
 MERGED from [dev.rikka.shizuku:aidl:13.1.5] /home/runner/.gradle/caches/9.8.2/transforms/8a34d512eeb973ecc12479d3cd9f4e47/transformed/aidl-13.1.5/AndroidManifest.xml:5:5-44
 MERGED from [dev.rikka.shizuku:aidl:13.1.5] /home/runner/.gradle/caches/9.8.2/transforms/8a34d512eeb973ecc12479d3cd9f4e47/transformed/aidl-13.1.5/AndroidManifest.xml:5:5-44
 	android:targetSdkVersion
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/AndroidManifest.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/src/main/AndroidManifest.xml
 uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
 ADDED from [androidx.work:work-runtime:2.12.0] /home/runner/.gradle/caches/9.8.2/transforms/76d65509e501147cab4dc93ce3518a31/transformed/work-runtime-2.12.0/AndroidManifest.xml:25:5-81
 	android:name

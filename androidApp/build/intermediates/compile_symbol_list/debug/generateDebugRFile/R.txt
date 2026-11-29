@@ -52,6 +52,7 @@ int drawable app_icon_zenith_white_foreground 0x0
 int drawable app_icon_zenith_white_full 0x0
 int drawable discord 0x0
 int drawable ic_android_auto 0x0
+int drawable ic_launcher_blank 0x0
 int drawable ic_launcher_foreground 0x0
 int drawable ic_launcher_monochrome 0x0
 int drawable ic_notification 0x0

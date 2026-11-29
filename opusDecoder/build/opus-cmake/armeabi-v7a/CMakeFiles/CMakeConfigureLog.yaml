@@ -146,7 +146,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
       
       The C compiler identification is Clang, found in:
-        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/4.1.2/CompilerIdC/CMakeCCompilerId.o
+        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/4.1.2/CompilerIdC/CMakeCCompilerId.o
       
   -
     kind: "find-v1"
@@ -1080,7 +1080,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
       
       The CXX compiler identification is Clang, found in:
-        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/4.1.2/CompilerIdCXX/CMakeCXXCompilerId.o
+        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/4.1.2/CompilerIdCXX/CMakeCXXCompilerId.o
       
   -
     kind: "find-v1"
@@ -1397,8 +1397,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1419,16 +1419,16 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_7ee5e
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_428e6
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c
         Android (16134705, +pgo, +bolt, +lto, +mlgo, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
         Target: armv7-none-linux-android24
         Thread model: posix
         InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin
          (in-process)
-         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -x c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c
+         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -x c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c
         clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-unknown-linux-gnu
         ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"
         ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"
@@ -1438,12 +1438,12 @@ events:
          /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi
          /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include
         End of search list.
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -o cmTC_7ee5e   && :
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -o cmTC_428e6   && :
         Android (16134705, +pgo, +bolt, +lto, +mlgo, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
         Target: armv7-none-linux-android24
         Thread model: posix
         InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin
-         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_7ee5e /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o
+         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_428e6 /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o
         
       exitCode: 0
   -
@@ -1476,16 +1476,16 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz']
+        ignore line: [Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_7ee5e]
-        ignore line: [[1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_428e6]
+        ignore line: [[1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
         ignore line: [Android (16134705  +pgo  +bolt  +lto  +mlgo  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
         ignore line: [Target: armv7-none-linux-android24]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin]
         ignore line: [ (in-process)]
-        ignore line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-9V4cwz -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -x c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
+        ignore line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CIRdbl -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -x c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
         ignore line: [clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-unknown-linux-gnu]
         ignore line: [ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"]
@@ -1495,12 +1495,12 @@ events:
         ignore line: [ /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi]
         ignore line: [ /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
         ignore line: [End of search list.]
-        ignore line: [[2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl --build-id=sha1 -Wl --no-rosegment -Wl --no-undefined-version -Wl --fatal-warnings -Wl --no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o -o cmTC_7ee5e   && :]
+        ignore line: [[2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl --build-id=sha1 -Wl --no-rosegment -Wl --no-undefined-version -Wl --fatal-warnings -Wl --no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o -o cmTC_428e6   && :]
         ignore line: [Android (16134705  +pgo  +bolt  +lto  +mlgo  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
         ignore line: [Target: armv7-none-linux-android24]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin]
-        link line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_7ee5e /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o]
+        link line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_428e6 /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o]
           arg [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld] ==> ignore
           arg [--sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot] ==> ignore
           arg [-EL] ==> ignore
@@ -1517,7 +1517,7 @@ events:
           arg [-dynamic-linker] ==> ignore
           arg [/system/bin/linker] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_7ee5e] ==> ignore
+          arg [cmTC_428e6] ==> ignore
           arg [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o] ==> obj [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o]
           arg [-L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm] ==> dir [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm]
           arg [-L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24] ==> dir [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24]
@@ -1529,7 +1529,7 @@ events:
           arg [--no-undefined-version] ==> ignore
           arg [--fatal-warnings] ==> ignore
           arg [--no-undefined] ==> ignore
-          arg [CMakeFiles/cmTC_7ee5e.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_428e6.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a] ==> lib [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a]
           arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
           arg [-ldl] ==> lib [dl]
@@ -1571,8 +1571,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1594,16 +1594,16 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_3953b
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat    -fPIE   -v -MD -MT CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_2e071
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat    -fPIE   -v -MD -MT CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
         Android (16134705, +pgo, +bolt, +lto, +mlgo, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
         Target: armv7-none-linux-android24
         Thread model: posix
         InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin
          (in-process)
-         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1 -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
+         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1 -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-unknown-linux-gnu
         ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"
         ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"
@@ -1614,12 +1614,12 @@ events:
          /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi
          /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include
         End of search list.
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_3953b   && :
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_2e071   && :
         Android (16134705, +pgo, +bolt, +lto, +mlgo, based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)
         Target: armv7-none-linux-android24
         Thread model: posix
         InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin
-         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_3953b /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o
+         "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_2e071 /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o
         
       exitCode: 0
   -
@@ -1654,16 +1654,16 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi']
+        ignore line: [Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_3953b]
-        ignore line: [[1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat    -fPIE   -v -MD -MT CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_2e071]
+        ignore line: [[1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat    -fPIE   -v -MD -MT CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Android (16134705  +pgo  +bolt  +lto  +mlgo  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
         ignore line: [Target: armv7-none-linux-android24]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin]
         ignore line: [ (in-process)]
-        ignore line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CADeXi -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1 -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" -cc1 -triple thumbv7-none-linux-android24 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=1 -target-cpu generic -target-feature +soft-float-abi -target-feature +read-tp-tpidruro -target-feature +vfp2 -target-feature +vfp2sp -target-feature +vfp3 -target-feature +vfp3d16 -target-feature +vfp3d16sp -target-feature +vfp3sp -target-feature -fp16 -target-feature -vfp4 -target-feature -vfp4d16 -target-feature -vfp4d16sp -target-feature -vfp4sp -target-feature -fp-armv8 -target-feature -fp-armv8d16 -target-feature -fp-armv8d16sp -target-feature -fp-armv8sp -target-feature -fullfp16 -target-feature +fp64 -target-feature +d32 -target-feature +neon -target-feature -sha2 -target-feature -aes -target-feature -fp16fml -target-abi aapcs-linux -mfloat-abi soft -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-J3FrnU -resource-dir /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21 -dependency-file CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1 -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/include -internal-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/lib/android/sdk/cmake/4.1.2/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 21.0.0 based upon LLVM 21.0.0 default target x86_64-unknown-linux-gnu]
         ignore line: [ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"]
@@ -1674,12 +1674,12 @@ events:
         ignore line: [ /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/arm-linux-androideabi]
         ignore line: [ /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
         ignore line: [End of search list.]
-        ignore line: [[2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl --build-id=sha1 -Wl --no-rosegment -Wl --no-undefined-version -Wl --fatal-warnings -Wl --no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_3953b   && :]
+        ignore line: [[2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -static-libstdc++ -Wl --build-id=sha1 -Wl --no-rosegment -Wl --no-undefined-version -Wl --fatal-warnings -Wl --no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_2e071   && :]
         ignore line: [Android (16134705  +pgo  +bolt  +lto  +mlgo  based on r574158c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d3c681d06fd303b36f16ed5c274735eb)]
         ignore line: [Target: armv7-none-linux-android24]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin]
-        link line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_3953b /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o]
+        link line: [ "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL -z now -z relro -z max-page-size=4096 --no-rosegment -X --hash-style=gnu --eh-frame-hdr -m armelf_linux_eabi -pie -dynamic-linker /system/bin/linker -o cmTC_2e071 /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24 -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib -L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl -lc /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/libclang_rt.builtins-arm-android.a -l:libunwind.a -ldl /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtend_android.o]
           arg [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld] ==> ignore
           arg [--sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot] ==> ignore
           arg [-EL] ==> ignore
@@ -1696,7 +1696,7 @@ events:
           arg [-dynamic-linker] ==> ignore
           arg [/system/bin/linker] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_3953b] ==> ignore
+          arg [cmTC_2e071] ==> ignore
           arg [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o] ==> obj [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24/crtbegin_dynamic.o]
           arg [-L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm] ==> dir [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/21/lib/linux/arm]
           arg [-L/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24] ==> dir [/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/24]
@@ -1708,7 +1708,7 @@ events:
           arg [--no-undefined-version] ==> ignore
           arg [--fatal-warnings] ==> ignore
           arg [--no-undefined] ==> ignore
-          arg [CMakeFiles/cmTC_3953b.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_2e071.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-Bstatic] ==> search static
           arg [-lc++] ==> lib [c++]
           arg [-Bdynamic] ==> search dynamic
@@ -1752,8 +1752,8 @@ events:
       - "libopus/cmake/OpusConfig.cmake:27 (c_feature_check)"
       - "libopus/CMakeLists.txt:16 (include)"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/libopus/CMakeFiles/CMakeTmp"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/libopus/CMakeFiles/CMakeTmp"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/libopus/CMakeFiles/CMakeTmp"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/libopus/CMakeFiles/CMakeTmp"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1765,21 +1765,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "COMPILE_VLA_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/libopus/CMakeFiles/CMakeTmp'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/libopus/CMakeFiles/CMakeTmp'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_d6ec3
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_d6ec3.dir/vla.c.o -MF CMakeFiles/cmTC_d6ec3.dir/vla.c.o.d -o CMakeFiles/cmTC_d6ec3.dir/vla.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake/vla.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_d6ec3.dir/vla.c.o -o cmTC_d6ec3  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_34136
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_34136.dir/vla.c.o -MF CMakeFiles/cmTC_34136.dir/vla.c.o.d -o CMakeFiles/cmTC_34136.dir/vla.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake/vla.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_34136.dir/vla.c.o -o cmTC_34136  -latomic -lm && :
         
       exitCode: 0
   -
@@ -1791,8 +1791,8 @@ events:
     checks:
       - "Looking for alloca.h"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-OKvC3B"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-OKvC3B"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-BCI90J"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-BCI90J"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1804,21 +1804,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HAVE_ALLOCA_H"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-OKvC3B'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-BCI90J'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_c097d
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_c097d.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_c097d.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_c097d.dir/CheckIncludeFile.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-OKvC3B/CheckIncludeFile.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_c097d.dir/CheckIncludeFile.c.o -o cmTC_c097d  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_d93e9
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_d93e9.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_d93e9.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_d93e9.dir/CheckIncludeFile.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-BCI90J/CheckIncludeFile.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_d93e9.dir/CheckIncludeFile.c.o -o cmTC_d93e9  -latomic -lm && :
         
       exitCode: 0
   -
@@ -1831,8 +1831,8 @@ events:
     checks:
       - "Looking for alloca"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-6eG0Ii"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-6eG0Ii"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ax9U3U"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ax9U3U"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1844,21 +1844,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "USE_ALLOCA_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-6eG0Ii'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ax9U3U'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_06ab0
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_06ab0.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_06ab0.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_06ab0.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-6eG0Ii/CheckSymbolExists.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_06ab0.dir/CheckSymbolExists.c.o -o cmTC_06ab0  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_03aa0
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_03aa0.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_03aa0.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_03aa0.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ax9U3U/CheckSymbolExists.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_03aa0.dir/CheckSymbolExists.c.o -o cmTC_03aa0  -latomic -lm && :
         
       exitCode: 0
   -
@@ -1870,8 +1870,8 @@ events:
     checks:
       - "Looking for floor in m"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kapGXV"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kapGXV"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mXVD7Z"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mXVD7Z"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1883,32 +1883,32 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HAVE_LIBM"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kapGXV'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mXVD7Z'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_71e7d
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -DCHECK_FUNCTION_EXISTS=floor -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_71e7d.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_71e7d.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_71e7d.dir/CheckFunctionExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kapGXV/CheckFunctionExists.c
-        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kapGXV/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'floor' [-Wincompatible-library-redeclaration]
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_9401c
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -DCHECK_FUNCTION_EXISTS=floor -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_9401c.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_9401c.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_9401c.dir/CheckFunctionExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mXVD7Z/CheckFunctionExists.c
+        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mXVD7Z/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'floor' [-Wincompatible-library-redeclaration]
             7 |   CHECK_FUNCTION_EXISTS(void);
               |   ^
         <command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
             3 | #define CHECK_FUNCTION_EXISTS floor
               |                               ^
-        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kapGXV/CheckFunctionExists.c:7:3: note: 'floor' is a builtin with type 'double (double)'
+        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mXVD7Z/CheckFunctionExists.c:7:3: note: 'floor' is a builtin with type 'double (double)'
         <command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
             3 | #define CHECK_FUNCTION_EXISTS floor
               |                               ^
         1 warning generated.
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -DCHECK_FUNCTION_EXISTS=floor -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_71e7d.dir/CheckFunctionExists.c.o -o cmTC_71e7d  -lm  -latomic -lm && :
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -DCHECK_FUNCTION_EXISTS=floor -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_9401c.dir/CheckFunctionExists.c.o -o cmTC_9401c  -lm  -latomic -lm && :
         
       exitCode: 0
   -
@@ -1921,8 +1921,8 @@ events:
     checks:
       - "Looking for lrintf"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Dk5gjY"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Dk5gjY"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-jXuCOp"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-jXuCOp"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1934,21 +1934,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HAVE_LRINTF"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Dk5gjY'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-jXuCOp'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_34cbe
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_34cbe.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_34cbe.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_34cbe.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Dk5gjY/CheckSymbolExists.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_34cbe.dir/CheckSymbolExists.c.o -o cmTC_34cbe  -lm  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_bfea6
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_bfea6.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_bfea6.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_bfea6.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-jXuCOp/CheckSymbolExists.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_bfea6.dir/CheckSymbolExists.c.o -o cmTC_bfea6  -lm  -latomic -lm && :
         
       exitCode: 0
   -
@@ -1961,8 +1961,8 @@ events:
     checks:
       - "Looking for lrint"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-HXFmw0"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-HXFmw0"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-eZWMnP"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-eZWMnP"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -1974,21 +1974,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HAVE_LRINT"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-HXFmw0'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-eZWMnP'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_b3c03
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_b3c03.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_b3c03.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_b3c03.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-HXFmw0/CheckSymbolExists.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_b3c03.dir/CheckSymbolExists.c.o -o cmTC_b3c03  -lm  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_76313
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_76313.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_76313.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_76313.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-eZWMnP/CheckSymbolExists.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_76313.dir/CheckSymbolExists.c.o -o cmTC_76313  -lm  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2001,8 +2001,8 @@ events:
     checks:
       - "Looking for elf_aux_info"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pikNhv"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pikNhv"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kngAT9"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kngAT9"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2014,23 +2014,23 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HAVE_ELF_AUX_INFO"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pikNhv'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kngAT9'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_65999
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pikNhv/CheckSymbolExists.c
-        FAILED: CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o 
-        /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_65999.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pikNhv/CheckSymbolExists.c
-        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pikNhv/CheckSymbolExists.c:8:19: error: use of undeclared identifier 'elf_aux_info'
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_bc6dc
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kngAT9/CheckSymbolExists.c
+        FAILED: CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o 
+        /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_bc6dc.dir/CheckSymbolExists.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kngAT9/CheckSymbolExists.c
+        /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-kngAT9/CheckSymbolExists.c:8:19: error: use of undeclared identifier 'elf_aux_info'
             8 |   return ((int*)(&elf_aux_info))[argc];
               |                   ^~~~~~~~~~~~
         1 error generated.
@@ -2047,8 +2047,8 @@ events:
     checks:
       - "Looking for arm_neon.h"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mQcfuP"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mQcfuP"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-AiKDdE"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-AiKDdE"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2060,21 +2060,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HAVE_ARM_NEON_H"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mQcfuP'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-AiKDdE'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_7f6fa
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_7f6fa.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_7f6fa.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_7f6fa.dir/CheckIncludeFile.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-mQcfuP/CheckIncludeFile.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_7f6fa.dir/CheckIncludeFile.c.o -o cmTC_7f6fa  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_6eac9
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE -MD -MT CMakeFiles/cmTC_6eac9.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_6eac9.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_6eac9.dir/CheckIncludeFile.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-AiKDdE/CheckIncludeFile.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_6eac9.dir/CheckIncludeFile.c.o -o cmTC_6eac9  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2089,8 +2089,8 @@ events:
     checks:
       - "Performing Test FAST_MATH_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NVx8p0"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NVx8p0"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-U8oBa9"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-U8oBa9"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2102,21 +2102,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "FAST_MATH_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NVx8p0'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-U8oBa9'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_851ae
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DFAST_MATH_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -ffast-math -MD -MT CMakeFiles/cmTC_851ae.dir/src.c.o -MF CMakeFiles/cmTC_851ae.dir/src.c.o.d -o CMakeFiles/cmTC_851ae.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NVx8p0/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_851ae.dir/src.c.o -o cmTC_851ae  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_d988d
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DFAST_MATH_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -ffast-math -MD -MT CMakeFiles/cmTC_d988d.dir/src.c.o -MF CMakeFiles/cmTC_d988d.dir/src.c.o.d -o CMakeFiles/cmTC_d988d.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-U8oBa9/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_d988d.dir/src.c.o -o cmTC_d988d  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2131,8 +2131,8 @@ events:
     checks:
       - "Performing Test STACK_PROTECTOR_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Ub74fB"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Ub74fB"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-clnHEd"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-clnHEd"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2144,21 +2144,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "STACK_PROTECTOR_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Ub74fB'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-clnHEd'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_150fe
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DSTACK_PROTECTOR_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -fstack-protector-strong -MD -MT CMakeFiles/cmTC_150fe.dir/src.c.o -MF CMakeFiles/cmTC_150fe.dir/src.c.o.d -o CMakeFiles/cmTC_150fe.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Ub74fB/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_150fe.dir/src.c.o -o cmTC_150fe  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_c12c9
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DSTACK_PROTECTOR_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -fstack-protector-strong -MD -MT CMakeFiles/cmTC_c12c9.dir/src.c.o -MF CMakeFiles/cmTC_c12c9.dir/src.c.o.d -o CMakeFiles/cmTC_c12c9.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-clnHEd/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_c12c9.dir/src.c.o -o cmTC_c12c9  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2173,8 +2173,8 @@ events:
     checks:
       - "Performing Test HIDDEN_VISIBILITY_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-aUF5Q5"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-aUF5Q5"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-uTUNeq"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-uTUNeq"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2186,21 +2186,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "HIDDEN_VISIBILITY_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-aUF5Q5'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-uTUNeq'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_ef86a
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DHIDDEN_VISIBILITY_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -fvisibility=hidden -MD -MT CMakeFiles/cmTC_ef86a.dir/src.c.o -MF CMakeFiles/cmTC_ef86a.dir/src.c.o.d -o CMakeFiles/cmTC_ef86a.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-aUF5Q5/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_ef86a.dir/src.c.o -o cmTC_ef86a  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_da4b8
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DHIDDEN_VISIBILITY_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -fvisibility=hidden -MD -MT CMakeFiles/cmTC_da4b8.dir/src.c.o -MF CMakeFiles/cmTC_da4b8.dir/src.c.o.d -o CMakeFiles/cmTC_da4b8.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-uTUNeq/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_da4b8.dir/src.c.o -o cmTC_da4b8  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2214,8 +2214,8 @@ events:
     checks:
       - "Performing Test Wall_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NEwXPj"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NEwXPj"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NnpIfu"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NnpIfu"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2227,21 +2227,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "Wall_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NEwXPj'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NnpIfu'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_25a38
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWall_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wall -MD -MT CMakeFiles/cmTC_25a38.dir/src.c.o -MF CMakeFiles/cmTC_25a38.dir/src.c.o.d -o CMakeFiles/cmTC_25a38.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NEwXPj/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_25a38.dir/src.c.o -o cmTC_25a38  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_ebdfb
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWall_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wall -MD -MT CMakeFiles/cmTC_ebdfb.dir/src.c.o -MF CMakeFiles/cmTC_ebdfb.dir/src.c.o.d -o CMakeFiles/cmTC_ebdfb.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-NnpIfu/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_ebdfb.dir/src.c.o -o cmTC_ebdfb  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2255,8 +2255,8 @@ events:
     checks:
       - "Performing Test W_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-nwmlHn"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-nwmlHn"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Uthu2L"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Uthu2L"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2268,21 +2268,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "W_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-nwmlHn'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Uthu2L'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_fcb30
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DW_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -W -MD -MT CMakeFiles/cmTC_fcb30.dir/src.c.o -MF CMakeFiles/cmTC_fcb30.dir/src.c.o.d -o CMakeFiles/cmTC_fcb30.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-nwmlHn/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_fcb30.dir/src.c.o -o cmTC_fcb30  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_9edcd
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DW_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -W -MD -MT CMakeFiles/cmTC_9edcd.dir/src.c.o -MF CMakeFiles/cmTC_9edcd.dir/src.c.o.d -o CMakeFiles/cmTC_9edcd.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-Uthu2L/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_9edcd.dir/src.c.o -o cmTC_9edcd  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2296,8 +2296,8 @@ events:
     checks:
       - "Performing Test Wstrictprototypes_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CuTHXK"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CuTHXK"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-8Trxm8"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-8Trxm8"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2309,21 +2309,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "Wstrictprototypes_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CuTHXK'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-8Trxm8'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_49d53
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWstrictprototypes_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wstrict-prototypes -MD -MT CMakeFiles/cmTC_49d53.dir/src.c.o -MF CMakeFiles/cmTC_49d53.dir/src.c.o.d -o CMakeFiles/cmTC_49d53.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-CuTHXK/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_49d53.dir/src.c.o -o cmTC_49d53  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_048cf
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWstrictprototypes_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wstrict-prototypes -MD -MT CMakeFiles/cmTC_048cf.dir/src.c.o -MF CMakeFiles/cmTC_048cf.dir/src.c.o.d -o CMakeFiles/cmTC_048cf.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-8Trxm8/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_048cf.dir/src.c.o -o cmTC_048cf  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2337,8 +2337,8 @@ events:
     checks:
       - "Performing Test Wextra_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-yVlhPo"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-yVlhPo"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ipv5xq"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ipv5xq"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2350,21 +2350,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "Wextra_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-yVlhPo'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ipv5xq'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_f3c4e
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWextra_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wextra -MD -MT CMakeFiles/cmTC_f3c4e.dir/src.c.o -MF CMakeFiles/cmTC_f3c4e.dir/src.c.o.d -o CMakeFiles/cmTC_f3c4e.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-yVlhPo/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_f3c4e.dir/src.c.o -o cmTC_f3c4e  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_69d11
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWextra_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wextra -MD -MT CMakeFiles/cmTC_69d11.dir/src.c.o -MF CMakeFiles/cmTC_69d11.dir/src.c.o.d -o CMakeFiles/cmTC_69d11.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-ipv5xq/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_69d11.dir/src.c.o -o cmTC_69d11  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2378,8 +2378,8 @@ events:
     checks:
       - "Performing Test Wcastalign_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-YhBUxT"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-YhBUxT"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-f079hk"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-f079hk"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2391,21 +2391,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "Wcastalign_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-YhBUxT'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-f079hk'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_11ce1
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWcastalign_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wcast-align -MD -MT CMakeFiles/cmTC_11ce1.dir/src.c.o -MF CMakeFiles/cmTC_11ce1.dir/src.c.o.d -o CMakeFiles/cmTC_11ce1.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-YhBUxT/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_11ce1.dir/src.c.o -o cmTC_11ce1  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_3ef17
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWcastalign_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wcast-align -MD -MT CMakeFiles/cmTC_3ef17.dir/src.c.o -MF CMakeFiles/cmTC_3ef17.dir/src.c.o.d -o CMakeFiles/cmTC_3ef17.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-f079hk/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_3ef17.dir/src.c.o -o cmTC_3ef17  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2419,8 +2419,8 @@ events:
     checks:
       - "Performing Test Wnestedexterns_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-1WkW4M"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-1WkW4M"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-DF0vVz"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-DF0vVz"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2432,21 +2432,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "Wnestedexterns_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-1WkW4M'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-DF0vVz'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_2e96c
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWnestedexterns_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wnested-externs -MD -MT CMakeFiles/cmTC_2e96c.dir/src.c.o -MF CMakeFiles/cmTC_2e96c.dir/src.c.o.d -o CMakeFiles/cmTC_2e96c.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-1WkW4M/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_2e96c.dir/src.c.o -o cmTC_2e96c  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_b73fc
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWnestedexterns_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wnested-externs -MD -MT CMakeFiles/cmTC_b73fc.dir/src.c.o -MF CMakeFiles/cmTC_b73fc.dir/src.c.o.d -o CMakeFiles/cmTC_b73fc.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-DF0vVz/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_b73fc.dir/src.c.o -o cmTC_b73fc  -latomic -lm && :
         
       exitCode: 0
   -
@@ -2460,8 +2460,8 @@ events:
     checks:
       - "Performing Test Wshadow_SUPPORTED"
     directories:
-      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-5QEE9k"
-      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-5QEE9k"
+      source: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pDRHwg"
+      binary: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pDRHwg"
     cmakeVariables:
       ANDROID_ABI: "armeabi-v7a"
       ANDROID_ARM_MODE: "thumb"
@@ -2473,21 +2473,21 @@ events:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
       CMAKE_CXX_COMPILER_TARGET: "armv7-none-linux-androideabi24"
       CMAKE_C_COMPILER_TARGET: "armv7-none-linux-androideabi24"
-      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=."
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=."
       CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
       CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
-      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni/libopus/cmake"
+      CMAKE_MODULE_PATH: "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni/libopus/cmake"
       CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
       CMAKE_SYSROOT: "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
     buildResult:
       variable: "Wshadow_SUPPORTED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-5QEE9k'
+        Change Dir: '/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pDRHwg'
         
-        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_a200b
-        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWshadow_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wshadow -MD -MT CMakeFiles/cmTC_a200b.dir/src.c.o -MF CMakeFiles/cmTC_a200b.dir/src.c.o.d -o CMakeFiles/cmTC_a200b.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-5QEE9k/src.c
-        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_a200b.dir/src.c.o -o cmTC_a200b  -latomic -lm && :
+        Run Build Command(s): /usr/local/lib/android/sdk/cmake/4.1.2/bin/ninja -v cmTC_4cec8
+        [1/2] /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DWshadow_SUPPORTED  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=.  -std=gnu99 -fPIE   -Wshadow -MD -MT CMakeFiles/cmTC_4cec8.dir/src.c.o -MF CMakeFiles/cmTC_4cec8.dir/src.c.o.d -o CMakeFiles/cmTC_4cec8.dir/src.c.o -c /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a/CMakeFiles/CMakeScratch/TryCompile-pDRHwg/src.c
+        [2/2] : && /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=armv7-none-linux-androideabi24 --sysroot=/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -ffunction-sections -fdata-sections -ffile-prefix-map=/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni=. -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_4cec8.dir/src.c.o -o cmTC_4cec8  -latomic -lm && :
         
       exitCode: 0
 ...

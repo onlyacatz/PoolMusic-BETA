@@ -4,7 +4,7 @@
             "outputFile": "com.metrolist.android.androidApp-mergeDebugResources-59:/values-ar/values-ar.xml",
             "map": [
                 {
-                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/generated/androidStrings/res/values-ar/strings.xml",
+                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/build/generated/androidStrings/res/values-ar/strings.xml",
                     "from": {
                         "startLines": "0,7,7,7,0,0,0,0,7,0,0,0,7,7,0,7,0,0,0,0,0,7,7,0,7,7,7,7,7,7,7,0,0,7,0,7,7,7,7,7,7,0,0,0,7,7,7,7,7,7,7,7,7,7,7,7,7,7",
                         "startColumns": "1093,282,1493,180,636,222,184,956,126,1018,764,694,14,73,477,564,840,900,386,307,112,1784,1613,430,2590,1706,2393,2223,2313,2134,2510,601,569,498,260,667,1942,1551,440,325,381,351,534,149,2690,241,707,1311,1237,830,1173,764,1084,1406,2047,1020,945,607",

@@ -1,13 +1,13 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml:2:13-83
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml:2:13-83
+ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml:2:13-83
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml:2:13-83
 	package
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml
 	xmlns:android
-		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml:2:23-81
+		ADDED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml:2:23-81
 uses-sdk
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml reason: use-sdk injection requested
-INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml reason: use-sdk injection requested
+INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml
 	android:minSdkVersion
-		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest15268987340708391937.xml
+		INJECTED from /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/shared/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest10986613143024221305.xml

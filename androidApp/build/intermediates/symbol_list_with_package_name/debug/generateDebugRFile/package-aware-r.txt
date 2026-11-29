@@ -53,6 +53,7 @@ drawable app_icon_zenith_white_foreground
 drawable app_icon_zenith_white_full
 drawable discord
 drawable ic_android_auto
+drawable ic_launcher_blank
 drawable ic_launcher_foreground
 drawable ic_launcher_monochrome
 drawable ic_notification

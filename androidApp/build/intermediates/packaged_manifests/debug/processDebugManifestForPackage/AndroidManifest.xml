@@ -101,7 +101,7 @@
         android:enableOnBackInvokedCallback="true"
         android:extractNativeLibs="true"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/ic_launcher_blank"
         android:label="Metrolist KMP Debug"
         android:networkSecurityConfig="@xml/network_security_config"
         android:supportsRtl="true"
@@ -262,7 +262,7 @@
             android:name="com.metrolist.android.MainActivityDynamic"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -281,7 +281,7 @@
             android:name="com.metrolist.android.MainActivityDefault"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -300,7 +300,7 @@
             android:name="com.metrolist.android.MainActivityGradient"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_gradient"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -319,7 +319,7 @@
             android:name="com.metrolist.android.MainActivityZenithWhite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_zenith_white"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -338,7 +338,7 @@
             android:name="com.metrolist.android.MainActivityZenithBlack"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_zenith_black"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -357,7 +357,7 @@
             android:name="com.metrolist.android.MainActivityKayeStatic"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_kaye_static"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -376,7 +376,7 @@
             android:name="com.metrolist.android.MainActivityDynamicBg"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -395,7 +395,7 @@
             android:name="com.metrolist.android.MainActivityPrideSpecial"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_pride_special"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -414,7 +414,7 @@
             android:name="com.metrolist.android.MainActivityMetromallow"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_metromallow"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -433,7 +433,7 @@
             android:name="com.metrolist.android.MainActivityLavenderLeap"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_lavender_leap"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -452,7 +452,7 @@
             android:name="com.metrolist.android.MainActivityArcticHaze"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_arctic_haze"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>
@@ -471,7 +471,7 @@
             android:name="com.metrolist.android.MainActivityOriginal"
             android:enabled="true"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
+            android:icon="@drawable/ic_launcher_blank"
             android:label="Metrolist KMP Debug"
             android:targetActivity="com.metrolist.android.MainActivity" >
             <intent-filter>

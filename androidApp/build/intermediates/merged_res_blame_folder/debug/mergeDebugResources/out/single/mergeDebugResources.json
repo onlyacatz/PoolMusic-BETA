@@ -56,6 +56,10 @@
         "source": "com.metrolist.android.androidApp-main-63:/mipmap-anydpi/ic_launcher_zenith_white.xml"
     },
     {
+        "merged": "com.metrolist.android.androidApp-debug-61:/drawable_ic_launcher_blank.xml.flat",
+        "source": "com.metrolist.android.androidApp-main-63:/drawable/ic_launcher_blank.xml"
+    },
+    {
         "merged": "com.metrolist.android.androidApp-debug-61:/layout_widget_compact_square.xml.flat",
         "source": "com.metrolist.android.androidApp-main-63:/layout/widget_compact_square.xml"
     },

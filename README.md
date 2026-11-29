@@ -22,11 +22,10 @@
 ## Key Features
 
 * **True Pure Black (`#000000`) Interface:** Zero-gray AMOLED surfaces across the player, library, navigation bars, and modals to maximize contrast and battery efficiency.
+* **Minimalist Iconless Launcher:** Blank `#000000` launcher tile for clean, distraction-free home screens.
 * **Direct YouTube Music Integration:** Sign in with your account to access personalized mixes, saved playlists, albums, artists, and search results in real time.
 * **Offline Playback & Local Downloads:** Download tracks and playlists directly to local storage for uninterrupted offline listening with background audio support.
 * **Synchronized Lyrics & Audio Engine:** Real-time synced lyrics view, gapless playback, sleep timer, playback speed/pitch controls, and native Opus decoding (`libopus`).
-* **Independent Package (`com.poolmusic.beta`):** Installs cleanly alongside any other music clients on your device without signature or package conflicts.
-* **Automated CI/CD Releases:** Every build is compiled automatically via GitHub Actions with SHA-256 checksum verification and full build logs attached to each release.
 
 ---
 
@@ -35,28 +34,4 @@
 1. Open the [**Releases**](../../releases) page of this repository.
 2. Expand the **Assets** section on the latest release.
 3. Download the `PoolMusic-Beta-YYYYMMDD_HHMMSS.apk` file.
-4. Open the APK on your Android device and allow installation from your browser or file manager if prompted.
-
----
-
-## Architecture & Tech Stack
-
-| Component | Technology |
-| :--- | :--- |
-| **UI Framework** | Jetpack Compose & Material Design 3 |
-| **Architecture** | Kotlin Multiplatform (`:androidApp`, `:shared`, `:opusDecoder`) |
-| **Audio Decoding** | Media3 / ExoPlayer + Native JNI `libopus` |
-| **Theme Engine** | Dynamic Material You with Pure Black AMOLED (`#000000`) default |
-| **CI/CD Pipeline** | GitHub Actions (JDK 21 Temurin + Gradle Automated Releases) |
-
----
-
-## Building from Source
-
-```bash
-git clone --recurse-submodules [https://github.com/$](https://github.com/$){{ github.repository }}.git
-cd PoolMusic-BETA
-
-chmod +x gradlew
-./gradlew :androidApp:assembleFossDebug
-```
+4. Install the APK on your Android device.

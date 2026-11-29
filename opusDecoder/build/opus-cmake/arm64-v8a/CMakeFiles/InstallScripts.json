@@ -1,8 +1,8 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/arm64-v8a/cmake_install.cmake",
-		"/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/arm64-v8a/libopus/cmake_install.cmake"
+		"/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/arm64-v8a/cmake_install.cmake",
+		"/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/arm64-v8a/libopus/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

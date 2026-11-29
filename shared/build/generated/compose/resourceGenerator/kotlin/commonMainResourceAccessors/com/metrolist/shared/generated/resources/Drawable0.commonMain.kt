@@ -12,6 +12,13 @@ import org.jetbrains.compose.resources.ResourceItem
 
 private const val MD: String = "composeResources/com.metrolist.shared.generated.resources/"
 
+@delegate:ResourceContentHash(-1_321_795_993)
+public val Res.drawable.ic_launcher_blank: DrawableResource by lazy {
+      DrawableResource("drawable:ic_launcher_blank", setOf(
+        ResourceItem(setOf(), "${MD}drawable/ic_launcher_blank.xml", -1, -1),
+      ))
+    }
+
 @delegate:ResourceContentHash(1_769_861_943)
 public val Res.drawable.library_cover_cached: DrawableResource by lazy {
       DrawableResource("drawable:library_cover_cached", setOf(
@@ -70,6 +77,7 @@ public val Res.drawable.logo: DrawableResource by lazy {
 
 @InternalResourceApi
 internal fun _collectCommonMainDrawable0Resources(map: MutableMap<String, DrawableResource>) {
+  map.put("ic_launcher_blank", Res.drawable.ic_launcher_blank)
   map.put("library_cover_cached", Res.drawable.library_cover_cached)
   map.put("library_cover_downloaded", Res.drawable.library_cover_downloaded)
   map.put("library_cover_episodes_for_later", Res.drawable.library_cover_episodes_for_later)

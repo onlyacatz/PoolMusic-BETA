@@ -63,7 +63,7 @@ rule C_STATIC_LIBRARY_LINKER__opus_Release
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /usr/local/lib/android/sdk/cmake/4.1.2/bin/cmake --regenerate-during-build -S/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/src/main/jni -B/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/opusDecoder/build/opus-cmake/armeabi-v7a
+  command = /usr/local/lib/android/sdk/cmake/4.1.2/bin/cmake --regenerate-during-build -S/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/src/main/jni -B/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/opusDecoder/build/opus-cmake/armeabi-v7a
   description = Re-running CMake...
   generator = 1
 

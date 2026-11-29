@@ -89,7 +89,7 @@
                     }
                 },
                 {
-                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/generated/androidStrings/res/values-te/strings.xml",
+                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/androidApp/build/generated/androidStrings/res/values-te/strings.xml",
                     "from": {
                         "startLines": "0,3,3,3,0,0,3,3,0,3,3,0,3,3,3,0,0,0,3,3,0,3,0,0,0,0,0,3,3,0,3,3,3,3,3,3,3,3,0,0,3,0,3,3,3,3,3,3,3,3,0,0,0,3,3,3,3,3,3,3",
                         "startColumns": "1163,296,947,193,661,222,2324,2258,181,2518,2874,994,740,816,131,1059,791,714,14,68,488,587,865,930,392,309,112,1257,1085,440,2077,1177,1861,1688,1773,1603,1988,2402,628,587,522,262,693,1424,1011,469,337,406,2580,2701,355,550,146,2189,255,2457,890,2771,1525,630",
