@@ -83,7 +83,7 @@ jobs:
           find . -type f -name "*.kt" -not -path "./.git*" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
           echo "  [OK] Tema Pure Black AMOLED (#000000) ativado por padrão"
 
-          # 6. Remover ícone do launcher sem quebrar referências XML (cria drawable #000000 válido)
+          # 6. Remover ícone do launcher e todos os ícones alternativos (<activity-alias>) sem quebrar o aapt2
           find . -type d -name "drawable" -not -path "./.git*" | while read -r res_drawable; do
             cat << 'EOF' > "${res_drawable}/ic_launcher_blank.xml"
           <?xml version="1.0" encoding="utf-8"?>
@@ -93,10 +93,10 @@ jobs:
           EOF
           done
 
-          find . -type f -name "AndroidManifest.xml" -not -path "./.git*" -exec sed -i \
-            -e 's|@mipmap/ic_launcher_round|@drawable/ic_launcher_blank|g' \
-            -e 's|@mipmap/ic_launcher|@drawable/ic_launcher_blank|g' {} +
-          echo "  [OK] Ícone do launcher removido (substituído por bloco preto puro #000000)"
+          find . -type f -name "AndroidManifest.xml" -not -path "./.git*" -exec sed -i -E \
+            -e 's|@mipmap/ic_launcher[a-zA-Z0-9_]*|@drawable/ic_launcher_blank|g' \
+            -e 's|@drawable/ic_launcher_blank[a-zA-Z0-9_]+|@drawable/ic_launcher_blank|g' {} +
+          echo "  [OK] Ícone principal e todos os ícones alternativos substituídos por bloco preto puro #000000"
 
           # 7. Gerar README.md do PoolMusic Beta
           cat << 'EOF' > README.md
