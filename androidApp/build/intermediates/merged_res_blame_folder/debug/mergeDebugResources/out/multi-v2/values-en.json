@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.metrolist.android.androidApp-mergeDebugResources-59:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/generated/androidStrings/res/values-en/strings.xml",
+                    "from": {
+                        "startLines": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+                        "startColumns": "120,160,65,449,284,1279,374,1074,888,981,800,1192,618,217,1377,726",
+                        "startOffsets": "120,160,65,449,284,1279,374,1074,888,981,800,1192,618,217,1377,726",
+                        "endColumns": "160,217,120,618,374,1377,449,1192,981,1074,888,1279,726,284,1449,800",
+                        "endOffsets": "160,217,120,618,374,1377,449,1192,981,1074,888,1279,726,284,1449,800"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,100,162,222,396,491,594,674,797,895,993,1086,1178,1291,1363,1440",
+                        "endColumns": "44,61,59,173,94,102,79,122,97,97,92,91,112,71,76,78",
+                        "endOffsets": "95,157,217,391,486,589,669,792,890,988,1081,1173,1286,1358,1435,1514"
+                    }
+                }
+            ]
+        }
+    ]
+}

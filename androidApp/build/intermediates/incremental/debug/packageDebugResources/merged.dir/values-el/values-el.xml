@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_like">Αγαπημένο</string>
+    <string name="add_to_favorites">Προσθήκη στα αγαπημένα</string>
+    <string name="add_to_playlist">Προσθήκη σε λίστα</string>
+    <string name="add_to_queue">Προσθήκη στην ουρά</string>
+    <string name="albums">Άλμπουμ</string>
+    <string name="artists">Καλλιτέχνες</string>
+    <string name="downloaded_songs">Κατεβασμένα τραγούδια</string>
+    <string name="filter_library">Βιβλιοθήκη</string>
+    <string name="history">Ιστορικό</string>
+    <string name="home">Αρχική</string>
+    <string name="import_cancelled_partial">Η εισαγωγή ακυρώθηκε. Προορισμός: %2$s. Αποθηκευμένα κομμάτια: τουλάχιστον %1$d. Για να συνεχίσετε, κάντε ξανά εισαγωγή και επιλέξτε αυτόν τον προορισμό.</string>
+    <string name="import_notification_progress_channel_name">Πρόοδος εισαγωγής λίστας αναπαραγωγής</string>
+    <string name="liked_songs">Αγαπημένα τραγούδια</string>
+    <string name="listen_together_became_host">Είστε πλέον ο οικοδεσπότης και ελέγχετε την αναπαραγωγή στο δωμάτιο</string>
+    <string name="listen_together_pending_approvals">Εκκρεμείς εγκρίσεις</string>
+    <string name="listen_together_queue_too_large">Η ουρά του δωματίου είναι πολύ μεγάλη. Αφαιρέστε μερικά κομμάτια και δοκιμάστε ξανά.</string>
+    <string name="listen_together_suggestion_approved">Η πρόταση τραγουδιού σας εγκρίθηκε</string>
+    <string name="listen_together_suggestion_rejected">Η πρόταση τραγουδιού σας απορρίφθηκε</string>
+    <string name="listen_together_suggestion_submitted">Η πρόταση στάλθηκε στον οικοδεσπότη</string>
+    <string name="listen_together_track_load_failed">Δεν ήταν δυνατή η φόρτωση του κομματιού του δωματίου</string>
+    <string name="play">Αναπαραγωγή</string>
+    <string name="playlists">Λίστες</string>
+    <string name="recognition_history_save_failed">Δεν ήταν δυνατή η αποθήκευση αυτού του τραγουδιού στο ιστορικό αναγνώρισης.</string>
+    <string name="remove_from_favorites">Αφαίρεση από τα αγαπημένα</string>
+    <string name="repeat_mode_all">Επανάληψη ουράς</string>
+    <string name="repeat_mode_off">Λειτουργία επανάληψης ανενεργό</string>
+    <string name="repeat_mode_one">Επανάληψη τρέχοντος τραγουδιού</string>
+    <string name="search">Αναζήτηση</string>
+    <string name="shuffle">Ανακάτεμα</string>
+    <string name="songs">Τραγούδια</string>
+    <string name="sponsorblock_skipped">Παραλείφθηκε προωθητικό τμήμα</string>
+    <string name="unknown">Άγνωστο</string>
+    <string name="widget_music_player">Αναπαραγωγέας μουσικής</string>
+    <string name="widget_recognizer_open_result">Άνοιγμα αναγνωρισμένου τραγουδιού</string>
+</resources>

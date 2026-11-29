@@ -1,0 +1,79 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.metrolist.android.androidApp-mergeDebugResources-59:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/home/runner/.gradle/caches/9.8.2/transforms/60769d930a698cef2f23223da865bd1d/transformed/appcompat-1.7.1/res/values-night-v8/values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "22,23,24,25,26,27,28,29",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "1219,1289,1373,1457,1553,1655,1757,1851",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "1284,1368,1452,1548,1650,1752,1846,1935"
+                    }
+                },
+                {
+                    "source": "/home/runner/.gradle/caches/9.8.2/transforms/5afcc36ac07ec45e524bdb474264fc50/transformed/core-splashscreen-1.2.0/res/values-night-v8/values-night-v8.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "195"
+                    },
+                    "to": {
+                        "startLines": "19",
+                        "startColumns": "4",
+                        "startOffsets": "1074",
+                        "endLines": "21",
+                        "endColumns": "12",
+                        "endOffsets": "1214"
+                    }
+                },
+                {
+                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/res/values-night/colors.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,131,202",
+                        "endColumns": "75,70,80",
+                        "endOffsets": "126,197,278"
+                    },
+                    "to": {
+                        "startLines": "2,17,18",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,922,993",
+                        "endColumns": "75,70,80",
+                        "endOffsets": "126,988,1069"
+                    }
+                },
+                {
+                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/res/values-night/widget_colors.xml",
+                    "from": {
+                        "startLines": "8,10,12,5,6,14,16,7,9,11,3,4,13,15",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "388,499,622,227,279,736,849,339,440,561,121,170,686,789",
+                        "endColumns": "51,61,63,51,59,52,62,48,58,60,48,56,49,59",
+                        "endOffsets": "435,556,681,274,334,784,907,383,494,617,165,222,731,844"
+                    },
+                    "to": {
+                        "startLines": "3,4,5,6,7,8,9,10,11,12,13,14,15,16",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "131,183,245,309,361,421,474,537,586,645,706,755,812,862",
+                        "endColumns": "51,61,63,51,59,52,62,48,58,60,48,56,49,59",
+                        "endOffsets": "178,240,304,356,416,469,532,581,640,701,750,807,857,917"
+                    }
+                }
+            ]
+        }
+    ]
+}

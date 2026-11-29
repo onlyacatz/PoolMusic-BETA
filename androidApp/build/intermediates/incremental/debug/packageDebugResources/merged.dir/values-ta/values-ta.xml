@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_like">விரும்பு</string>
+    <string name="add_to_favorites">பிடித்தவைகளில் சேர்க்கவும்</string>
+    <string name="add_to_playlist">பிளேலிச்ட்டில் சேர்க்கவும்</string>
+    <string name="add_to_queue">வரிசையில் சேர்க்கவும்</string>
+    <string name="albums">ஆல்பம்</string>
+    <string name="artists">கலைஞர்கள்</string>
+    <string name="downloaded_songs">பதிவிறக்கம் செய்யப்பட்ட பாடல்கள்</string>
+    <string name="filter_library">நூலகம்</string>
+    <string name="history">வரலாறு</string>
+    <string name="home">வீடு</string>
+    <string name="import_cancelled_partial">இறக்குமதி ரத்துசெய்யப்பட்டது. இலக்கு: %2$s. சேமிக்கப்பட்ட பாடல்கள்: குறைந்தது %1$d. தொடர, மீண்டும் இறக்குமதி செய்து இதே இலக்கைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="import_notification_progress_channel_name">பிளேலிச்ட் இறக்குமதி முன்னேற்றம்</string>
+    <string name="liked_songs">விரும்பிய பாடல்கள்</string>
+    <string name="listen_together_became_host">இப்போது நீங்கள் நடத்துநர்; அறையில் இசை இயக்கத்தை நீங்கள் கட்டுப்படுத்துகிறீர்கள்</string>
+    <string name="listen_together_pending_approvals">ஒப்புதலுக்குக் காத்திருப்பவை</string>
+    <string name="listen_together_queue_too_large">அறையின் வரிசை மிகப் பெரியதாக உள்ளது. சில பாடல்களை அகற்றி மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="listen_together_suggestion_approved">உங்கள் பாடல் பரிந்துரை ஏற்கப்பட்டது</string>
+    <string name="listen_together_suggestion_rejected">உங்கள் பாடல் பரிந்துரை நிராகரிக்கப்பட்டது</string>
+    <string name="listen_together_suggestion_submitted">பரிந்துரை நடத்துநருக்கு அனுப்பப்பட்டது</string>
+    <string name="listen_together_track_load_failed">அறையின் பாடலை ஏற்ற முடியவில்லை</string>
+    <string name="play">இயக்கு</string>
+    <string name="playlists">பிளேலிச்ட்கள்</string>
+    <string name="recognition_history_save_failed">இந்தப் பாடலை அடையாளம் கண்ட வரலாற்றில் சேமிக்க முடியவில்லை.</string>
+    <string name="remove_from_favorites">பிடித்தவைகளிலிருந்து அகற்றவும்</string>
+    <string name="repeat_mode_all">வரிசையை மீண்டும் செய்யவும்</string>
+    <string name="repeat_mode_off">மீண்டும் இயக்கும் பயன்முறை முடக்கப்பட்டுள்ளது</string>
+    <string name="repeat_mode_one">தற்போதைய பாடலை மீண்டும் செய்யவும்</string>
+    <string name="search">தேடல்</string>
+    <string name="shuffle">கலக்கு</string>
+    <string name="songs">பாடல்கள்</string>
+    <string name="sponsorblock_skipped">விளம்பரப் பகுதி தவிர்க்கப்பட்டது</string>
+    <string name="unknown">தெரியவில்லை</string>
+    <string name="widget_music_player">மியூசிக் பிளேயர்</string>
+    <string name="widget_recognizer_open_result">அடையாளம் கண்ட பாடலைத் திற</string>
+</resources>

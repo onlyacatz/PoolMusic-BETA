@@ -4,8 +4,8 @@
 
 **A Pure Black (`#000000`) AMOLED Android music client with direct YouTube Music integration, synchronized lyrics, and offline playback.**
 
-[![Automated Build](https://img.shields.io/github/actions/workflow/status/OWNER/REPO/build-poolmusic-beta.yml?style=for-the-badge&label=CI%20Build&color=000000)](../../actions)
-[![Latest Release](https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge&label=Release&color=FF0033)](../../releases/latest)
+[![Automated Build](https://img.shields.io/github/actions/workflow/status/onlyacatz/PoolMusic-BETA/build-poolmusic-beta.yml?style=for-the-badge&label=CI%20Build&color=000000)](../../actions)
+[![Latest Release](https://img.shields.io/github/v/release/onlyacatz/PoolMusic-BETA?style=for-the-badge&label=Release&color=FF0033)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#)
 [![Theme](https://img.shields.io/badge/Theme-Pure%20Black%20AMOLED-000000?style=for-the-badge)](#)
 
@@ -37,8 +37,6 @@
 3. Download the `PoolMusic-Beta-YYYYMMDD_HHMMSS.apk` file.
 4. Open the APK on your Android device and allow installation from your browser or file manager if prompted.
 
-> **Integrity Verification:** Every release includes the exact `SHA-256` checksum and full Gradle compilation log (`build-log-*.txt`) so you can verify package authenticity before installing.
-
 ---
 
 ## Architecture & Tech Stack
@@ -55,13 +53,10 @@
 
 ## Building from Source
 
-If you want to compile the APK locally instead of using the automated GitHub Actions releases:
-
 ```bash
-# Clone the repository
-git clone --recurse-submodules [https://github.com/OWNER/REPO.git](https://github.com/OWNER/REPO.git)
-cd REPO
+git clone --recurse-submodules [https://github.com/$](https://github.com/$){{ github.repository }}.git
+cd PoolMusic-BETA
 
-# Build the Android debug APK
 chmod +x gradlew
 ./gradlew :androidApp:assembleFossDebug
+```

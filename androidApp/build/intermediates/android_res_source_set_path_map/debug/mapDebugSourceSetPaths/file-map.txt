@@ -1,0 +1,8 @@
+com.metrolist.android.androidApp-androidStrings-0 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/generated/androidStrings/res
+com.metrolist.android.androidApp-updated_navigation_xml-1 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/generated/updated_navigation_xml/debug
+com.metrolist.android.androidApp-packageDebugResources-2 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.metrolist.android.androidApp-packageDebugResources-3 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.metrolist.android.androidApp-debug-4 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/build/intermediates/merged_res/debug/mergeDebugResources
+com.metrolist.android.androidApp-debug-5 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/debug/res
+com.metrolist.android.androidApp-main-6 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/res
+gradleHome-0 /home/runner/.gradle

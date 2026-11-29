@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_like">پسند کریں</string>
+    <string name="add_to_favorites">پسندیدہ میں شامل کریں</string>
+    <string name="add_to_playlist">پلے لسٹ میں شامل کریں</string>
+    <string name="add_to_queue">قطار میں شامل کریں</string>
+    <string name="import_cancelled_partial">درآمد منسوخ ہو گئی۔ منزل: %2$s۔ محفوظ کردہ گانے: کم از کم %1$d۔ جاری رکھنے کے لیے دوبارہ درآمد کریں اور یہی منزل منتخب کریں۔</string>
+    <string name="import_notification_progress_channel_name">پلے لسٹ کی درآمد کی پیش رفت</string>
+    <string name="listen_together_became_host">اب آپ میزبان ہیں اور کمرے کا پلے بیک آپ کے اختیار میں ہے</string>
+    <string name="listen_together_pending_approvals">منظوری کے منتظر</string>
+    <string name="listen_together_queue_too_large">کمرے کی قطار بہت بڑی ہے۔ کچھ گانے ہٹائیں اور دوبارہ کوشش کریں۔</string>
+    <string name="listen_together_suggestion_approved">آپ کے گانے کی تجویز منظور ہو گئی</string>
+    <string name="listen_together_suggestion_rejected">آپ کے گانے کی تجویز مسترد ہو گئی</string>
+    <string name="listen_together_suggestion_submitted">تجویز میزبان کو بھیج دی گئی</string>
+    <string name="listen_together_track_load_failed">کمرے کا گانا لوڈ نہیں ہو سکا</string>
+    <string name="recognition_history_save_failed">یہ گانا شناخت کی سرگزشت میں محفوظ نہیں ہو سکا۔</string>
+    <string name="remove_from_favorites">پسندیدہ سے ہٹائیں</string>
+    <string name="songs">گانے</string>
+    <string name="sponsorblock_skipped">تشہیری حصہ چھوڑ دیا گیا</string>
+    <string name="widget_recognizer_open_result">شناخت شدہ گانا کھولیں</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_like">Lik</string>
+    <string name="add_to_favorites">Legg til i favoritter</string>
+    <string name="add_to_playlist">Legg til i spilleliste</string>
+    <string name="add_to_queue">Legg til i køen</string>
+    <string name="albums">Album</string>
+    <string name="artists">Artister</string>
+    <string name="downloaded_songs">Nedlastede sanger</string>
+    <string name="filter_library">Bibliotek</string>
+    <string name="history">Lyttehistorikk</string>
+    <string name="home">Hjem</string>
+    <string name="import_cancelled_partial">Import avbrutt. Mål: %2$s. Lagrede sanger: minst %1$d. Importer på nytt og velg dette målet for å fortsette.</string>
+    <string name="import_notification_progress_channel_name">Fremdrift for spillelisteimport</string>
+    <string name="liked_songs">Likte sanger</string>
+    <string name="listen_together_became_host">Du er nå verten og styrer avspillingen i rommet</string>
+    <string name="listen_together_pending_approvals">Venter på godkjenning</string>
+    <string name="listen_together_queue_too_large">Romkøen er for lang. Fjern noen sanger og prøv igjen.</string>
+    <string name="listen_together_suggestion_approved">Sangforslaget ditt ble godkjent</string>
+    <string name="listen_together_suggestion_rejected">Sangforslaget ditt ble avvist</string>
+    <string name="listen_together_suggestion_submitted">Forslag sendt til verten</string>
+    <string name="listen_together_track_load_failed">Kunne ikke laste inn sangen i rommet</string>
+    <string name="play">Spill</string>
+    <string name="playlists">Spillelister</string>
+    <string name="recognition_history_save_failed">Denne sangen kunne ikke lagres i gjenkjenningshistorikken.</string>
+    <string name="remove_from_favorites">Fjern fra favoritter</string>
+    <string name="repeat_mode_all">Gjentar køen</string>
+    <string name="repeat_mode_off">Gjentagelse av</string>
+    <string name="repeat_mode_one">Gjentar én sang</string>
+    <string name="search">Søk</string>
+    <string name="shuffle">Omstokk</string>
+    <string name="songs">Sanger</string>
+    <string name="sponsorblock_skipped">Reklamesegment hoppet over</string>
+    <string name="unknown">Ukjent</string>
+    <string name="widget_music_player">Musikkspiller</string>
+    <string name="widget_recognizer_open_result">Åpne den gjenkjente sangen</string>
+</resources>

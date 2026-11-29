@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_like">Упадабаць</string>
+    <string name="add_to_favorites">Дадаць у абранае</string>
+    <string name="add_to_playlist">Дадаць у плэй-ліст</string>
+    <string name="add_to_queue">Дадаць у чаргу</string>
+    <string name="albums">Альбомы</string>
+    <string name="artists">Выканаўцы</string>
+    <string name="downloaded_songs">Спампаваныя кампазіцыі</string>
+    <string name="history">Гісторыя</string>
+    <string name="home">Галоўнае</string>
+    <string name="import_cancelled_partial">Імпарт скасаваны. Месца прызначэння: %2$s. Захавана трэкаў: не менш за %1$d. Каб працягнуць, пачніце імпарт зноў і выберыце гэтае месца прызначэння.</string>
+    <string name="import_notification_progress_channel_name">Ход імпарту плэй-лістоў</string>
+    <string name="liked_songs">Упадабаныя кампазіцыі</string>
+    <string name="listen_together_became_host">Цяпер вы вядучы і кіруеце прайграваннем у пакоі</string>
+    <string name="listen_together_pending_approvals">Чакаюць ухвалення</string>
+    <string name="listen_together_queue_too_large">Чарга пакоя занадта вялікая. Выдаліце некалькі трэкаў і паўтарыце спробу.</string>
+    <string name="listen_together_suggestion_approved">Ваша прапанова песні ўхвалена</string>
+    <string name="listen_together_suggestion_rejected">Ваша прапанова песні адхілена</string>
+    <string name="listen_together_suggestion_submitted">Прапанова адпраўлена вядучаму</string>
+    <string name="listen_together_track_load_failed">Не ўдалося загрузіць трэк пакоя</string>
+    <string name="play">Прайграць</string>
+    <string name="playlists">Плэй-лісты</string>
+    <string name="recognition_history_save_failed">Не ўдалося захаваць гэтую песню ў гісторыі распазнавання.</string>
+    <string name="remove_from_favorites">Выдаліць з абранага</string>
+    <string name="repeat_mode_all">Паўтарыць чаргу</string>
+    <string name="repeat_mode_off">Рэжым паўтору выключаны</string>
+    <string name="repeat_mode_one">Паўтарыць бягучую песню</string>
+    <string name="search">Пошук</string>
+    <string name="shuffle">Перамяшаць</string>
+    <string name="songs">Песні</string>
+    <string name="sponsorblock_skipped">Рэкламны сегмент прапушчаны</string>
+    <string name="unknown">Невядомы</string>
+    <string name="widget_music_player">Музычны прайгравальнік</string>
+    <string name="widget_recognizer_open_result">Адкрыць распазнаную песню</string>
+</resources>

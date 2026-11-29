@@ -1,0 +1,5 @@
+com.metrolist.shared-androidMain-0 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/generated/updated_navigation_xml/androidMain/res
+com.metrolist.shared-packageAndroidMainResources-1 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/incremental/androidMain/packageAndroidMainResources/merged.dir
+com.metrolist.shared-packageAndroidMainResources-2 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/incremental/androidMain/packageAndroidMainResources/stripped.dir
+com.metrolist.shared-packageAndroidMainResources-3 /home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/shared/build/intermediates/packaged_res/androidMain/packageAndroidMainResources/res
+gradleHome-0 /home/runner/.gradle

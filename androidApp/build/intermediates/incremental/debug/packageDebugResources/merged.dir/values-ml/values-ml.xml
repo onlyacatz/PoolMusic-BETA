@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_like">ലൈക്ക്</string>
+    <string name="add_to_favorites">പ്രിയപ്പെട്ടവയിലേക്ക് ചേർക്കുക</string>
+    <string name="add_to_playlist">പ്ലേലിസ്റ്റിൽ ആഡ് ചെയ്യുക</string>
+    <string name="add_to_queue">ക്യൂവിൽ ചേർക്കുക</string>
+    <string name="albums">ആൽബങ്ങൾ</string>
+    <string name="artists">കലാകാരന്മാർ</string>
+    <string name="downloaded_songs">ഡൗൺലോഡ് ചെയ്‌ത പാട്ടുകൾ</string>
+    <string name="filter_library">ലൈബ്രറി</string>
+    <string name="history">ചരിത്രം</string>
+    <string name="home">ഹോം</string>
+    <string name="import_cancelled_partial">ഇറക്കുമതി റദ്ദാക്കി. ലക്ഷ്യസ്ഥാനം: %2$s. സൂക്ഷിച്ച പാട്ടുകൾ: കുറഞ്ഞത് %1$d. തുടരാൻ വീണ്ടും ഇറക്കുമതി ചെയ്ത് ഇതേ ലക്ഷ്യസ്ഥാനം തിരഞ്ഞെടുക്കുക.</string>
+    <string name="import_notification_progress_channel_name">പ്ലേലിസ്റ്റ് ഇറക്കുമതിയുടെ പുരോഗതി</string>
+    <string name="liked_songs">ഇഷ്ടപ്പെട്ട പാട്ടുകൾ</string>
+    <string name="listen_together_became_host">ഇപ്പോൾ നിങ്ങളാണ് ഹോസ്റ്റ്; മുറിയിലെ പ്ലേബാക്ക് നിങ്ങളുടെ നിയന്ത്രണത്തിലാണ്</string>
+    <string name="listen_together_pending_approvals">അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നവ</string>
+    <string name="listen_together_queue_too_large">മുറിയിലെ ക്യൂ വളരെ വലുതാണ്. ചില പാട്ടുകൾ നീക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="listen_together_suggestion_approved">നിങ്ങൾ നിർദ്ദേശിച്ച പാട്ട് അംഗീകരിച്ചു</string>
+    <string name="listen_together_suggestion_rejected">നിങ്ങൾ നിർദ്ദേശിച്ച പാട്ട് നിരസിച്ചു</string>
+    <string name="listen_together_suggestion_submitted">നിർദ്ദേശം ഹോസ്റ്റിന് അയച്ചു</string>
+    <string name="listen_together_track_load_failed">മുറിയിലെ പാട്ട് ലോഡ് ചെയ്യാനായില്ല</string>
+    <string name="play">പ്ലേ ചെയ്യുക</string>
+    <string name="playlists">പ്ലേലിസ്റ്റുകൾ</string>
+    <string name="recognition_history_save_failed">ഈ പാട്ട് തിരിച്ചറിഞ്ഞ പാട്ടുകളുടെ ചരിത്രത്തിൽ സൂക്ഷിക്കാനായില്ല.</string>
+    <string name="remove_from_favorites">പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കം ചെയ്യുക</string>
+    <string name="repeat_mode_all">ക്യൂ റിപീറ്റ് ചെയ്യുക</string>
+    <string name="repeat_mode_off">റിപീറ്റ് മോഡ് ഓഫ്</string>
+    <string name="repeat_mode_one">ഈ പാട്ട് റിപീറ്റ് ചെയ്യുക</string>
+    <string name="search">തിരയുക</string>
+    <string name="shuffle">ഷഫിൾ</string>
+    <string name="songs">പാട്ടുകൾ</string>
+    <string name="sponsorblock_skipped">പ്രചാരണ ഭാഗം ഒഴിവാക്കി</string>
+    <string name="unknown">അറിയാത്തവ</string>
+    <string name="widget_music_player">മ്യൂസിക് പ്ലെയർ</string>
+    <string name="widget_recognizer_open_result">തിരിച്ചറിഞ്ഞ പാട്ട് തുറക്കുക</string>
+</resources>

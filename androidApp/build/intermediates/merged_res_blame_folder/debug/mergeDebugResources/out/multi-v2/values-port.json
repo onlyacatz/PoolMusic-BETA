@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.metrolist.android.androidApp-mergeDebugResources-59:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/home/runner/.gradle/caches/9.8.2/transforms/60769d930a698cef2f23223da865bd1d/transformed/appcompat-1.7.1/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

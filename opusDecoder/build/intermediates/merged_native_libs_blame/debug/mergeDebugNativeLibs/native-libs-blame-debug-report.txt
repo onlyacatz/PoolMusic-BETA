@@ -1,0 +1,2 @@
+lib/arm64-v8a/libopusV2JNI.so->Project
+lib/armeabi-v7a/libopusV2JNI.so->Project

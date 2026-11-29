@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.metrolist.android.androidApp-mergeDebugResources-59:/values-night-v31/values-night-v31.xml",
+            "map": [
+                {
+                    "source": "/home/runner/work/PoolMusic-BETA/PoolMusic-BETA/source_repo/androidApp/src/main/res/values-night-v31/widget_colors.xml",
+                    "from": {
+                        "startLines": "8,10,12,5,6,14,16,7,9,11,3,4,13,15",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "534,697,870,295,373,1025,1181,459,612,785,139,214,961,1095",
+                        "endColumns": "77,87,90,77,85,69,88,74,84,84,74,80,63,85",
+                        "endOffsets": "607,780,956,368,454,1090,1265,529,692,865,209,290,1020,1176"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,133,221,312,390,476,546,635,710,795,880,955,1036,1100",
+                        "endColumns": "77,87,90,77,85,69,88,74,84,84,74,80,63,85",
+                        "endOffsets": "128,216,307,385,471,541,630,705,790,875,950,1031,1095,1181"
+                    }
+                }
+            ]
+        }
+    ]
+}
