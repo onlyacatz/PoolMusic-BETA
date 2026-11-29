@@ -12,75 +12,109 @@ permissions:
   contents: write
 
 jobs:
-  generate-and-build:
+  refactor-and-build:
     runs-on: ubuntu-latest
+    # Evita loop infinito quando o próprio bot comitar os arquivos refatorados
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
 
     steps:
-      - name: "1/7 • Generate Build Metadata"
+      - name: "1/6 • Checkout Local Repository"
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: "2/6 • Generate Build Metadata"
         id: meta
         run: |
           UTC_TAG=$(date -u +"%Y.%m.%d-%H%M%S")
           UTC_READABLE=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
           FILE_STAMP=$(date -u +"%Y%m%d_%H%M%S")
+          SHORT_SHA=$(git rev-parse --short HEAD | tr -d '\r\n')
+          COMMIT_MSG=$(git log -1 --pretty=%s | tr -d '\r\n')
+
           echo "tag=v${UTC_TAG}-b${{ github.run_number }}" >> "$GITHUB_OUTPUT"
           echo "readable_date=${UTC_READABLE}" >> "$GITHUB_OUTPUT"
           echo "file_stamp=${FILE_STAMP}" >> "$GITHUB_OUTPUT"
+          echo "sha=${SHORT_SHA}" >> "$GITHUB_OUTPUT"
+          echo "msg=${COMMIT_MSG}" >> "$GITHUB_OUTPUT"
 
           echo "============================================================"
-          echo "  STEP 1/7 | METADATA GENERATED"
-          echo "  Release Tag : v${UTC_TAG}-b${{ github.run_number }}"
-          echo "  Timestamp   : ${UTC_READABLE}"
+          echo "  STEP 2/6 | BUILD METADATA READY"
+          echo "  Tag       : v${UTC_TAG}-b${{ github.run_number }}"
+          echo "  Timestamp : ${UTC_READABLE}"
+          echo "  Commit    : ${SHORT_SHA}"
           echo "============================================================"
 
-      - name: "2/7 • Fetch Upstream Source"
-        id: upstream
-        run: |
-          echo "============================================================"
-          echo "  STEP 2/7 | CLONING UPSTREAM REPOSITORY"
-          echo "============================================================"
-          git clone --depth 1 --recurse-submodules -q https://github.com/mostafaalagamy/Metrolist.git source_repo
-          if [ ! -d "source_repo/androidApp" ]; then
-            echo "ERROR: Expected androidApp directory not found."
-            exit 1
-          fi
-          UPSTREAM_SHA=$(git -C source_repo rev-parse --short HEAD)
-          UPSTREAM_MSG=$(git -C source_repo log -1 --pretty=%s | tr -d '\r\n')
-          echo "sha=${UPSTREAM_SHA}" >> "$GITHUB_OUTPUT"
-          echo "msg=${UPSTREAM_MSG}" >> "$GITHUB_OUTPUT"
-          find source_repo -name ".git*" -maxdepth 4 -exec rm -rf {} + 2>/dev/null || true
-          echo "  [OK] Cloned base commit ${UPSTREAM_SHA} (${UPSTREAM_MSG})"
-
-      - name: "3/7 • Set Up JDK 21 & Android SDK"
+      - name: "3/6 • Set Up JDK 21 & Android SDK"
         uses: actions/setup-java@v4
         with:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: "4/7 • Rebrand to PoolMusic Beta & Apply Pure Black Theme"
+      - name: "4/6 • Refactor All Metrolist References & Remove App Icon"
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1 || true
 
           echo "============================================================"
-          echo "  STEP 4/7 | REBRANDING & PURE BLACK AMOLED CONFIGURATION"
+          echo "  STEP 4/6 | REFACTORING REPOSITORY TO POOLMUSIC BETA"
           echo "============================================================"
-          cd source_repo
 
-          find . -type f -name "strings.xml" -exec sed -i 's/>Metrolist</>PoolMusic Beta</g' {} +
-          echo "  [OK] Localized strings updated to 'PoolMusic Beta'"
+          # 1. Mover diretórios de código-fonte com/metrolist/music -> com/poolmusic/beta
+          find . -type d -path "*/com/metrolist/music" -not -path "./.git*" | while read -r dir; do
+            parent_dir=$(dirname "$(dirname "$dir")")
+            mkdir -p "${parent_dir}/poolmusic/beta"
+            cp -r "${dir}/." "${parent_dir}/poolmusic/beta/"
+            rm -rf "${parent_dir}/metrolist"
+          done
 
-          if [ -f "settings.gradle.kts" ]; then
-            sed -i 's/rootProject.name = "Metrolist"/rootProject.name = "PoolMusicBeta"/g' settings.gradle.kts
-          fi
+          # Caso sobrem pastas com/metrolist genéricas
+          find . -type d -path "*/com/metrolist" -not -path "./.git*" | while read -r dir; do
+            parent_dir=$(dirname "$dir")
+            mkdir -p "${parent_dir}/poolmusic"
+            cp -r "${dir}/." "${parent_dir}/poolmusic/"
+            rm -rf "$dir"
+          done
+          echo "  [OK] Diretórios de pacotes migrados para com/poolmusic/beta"
 
-          if [ -f "androidApp/build.gradle.kts" ]; then
-            sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' androidApp/build.gradle.kts
-            echo "  [OK] Package ID set to 'com.poolmusic.beta'"
-          fi
+          # 2. Caçar e substituir todas as referências em arquivos de código, XML, Gradle e configs
+          find . -type f \
+            -not -path "./.git*" \
+            -not -path "./.github*" \
+            \( -name "*.kt" -o -name "*.java" -o -name "*.xml" -o -name "*.kts" -o -name "*.gradle" -o -name "*.properties" -o -name "*.pro" -o -name "*.json" -o -name "*.toml" -o -name "*.desktop" -o -name "*.yaml" -o -name "*.yml" \) \
+            -exec sed -i \
+              -e 's/com\.metrolist\.music/com.poolmusic.beta/g' \
+              -e 's/com\.metrolist/com.poolmusic/g' \
+              -e 's/PoolMusic Beta Beta/PoolMusic Beta/g' \
+              -e 's/Metrolist/PoolMusic Beta/g' \
+              -e 's/METROLIST/POOLMUSIC_BETA/g' \
+              -e 's/metrolist/poolmusic/g' {} +
 
-          find . -type f -name "*.kt" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
-          find . -type f -name "*.kt" -exec sed -i 's/"Metrolist"/"PoolMusic Beta"/g' {} +
-          echo "  [OK] Pure Black AMOLED (#000000) enabled by default"
+          # Garantir rootProject.name sem espaços para não quebrar o Gradle
+          [ -f "settings.gradle.kts" ] && sed -i 's/rootProject.name = "PoolMusic Beta"/rootProject.name = "PoolMusicBeta"/g' settings.gradle.kts
+          echo "  [OK] Todas as referências 'Metrolist' substituídas por 'PoolMusic Beta'"
 
+          # 3. Forçar tema Pure Black AMOLED (#000000) como padrão
+          find . -type f -name "*.kt" -not -path "./.git*" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
+          echo "  [OK] Tema Pure Black AMOLED (#000000) ativado por padrão"
+
+          # 4. Remover ícone do app (substituir por drawable liso #000000 à prova de falhas no aapt2)
+          find . -type f \( -name "ic_launcher*.png" -o -name "ic_launcher*.webp" -o -name "ic_launcher*.xml" \) -not -path "./.git*" -delete
+
+          find . -type d -name "drawable" -not -path "./.git*" | while read -r res_drawable; do
+            cat << 'EOF' > "${res_drawable}/ic_launcher_blank.xml"
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+              <solid android:color="#000000" />
+          </shape>
+          EOF
+          done
+
+          find . -type f -name "AndroidManifest.xml" -not -path "./.git*" -exec sed -i \
+            -e 's|@mipmap/ic_launcher_round|@drawable/ic_launcher_blank|g' \
+            -e 's|@mipmap/ic_launcher|@drawable/ic_launcher_blank|g' {} +
+          echo "  [OK] Ícone do launcher removido (substituído por bloco #000000)"
+
+          # 5. Atualizar README.md do repositório
           cat << 'EOF' > README.md
           <div align="center">
 
@@ -106,11 +140,10 @@ jobs:
           ## Key Features
 
           * **True Pure Black (`#000000`) Interface:** Zero-gray AMOLED surfaces across the player, library, navigation bars, and modals to maximize contrast and battery efficiency.
+          * **Minimalist Iconless Launcher:** Blank `#000000` launcher tile for clean, distraction-free home screens.
           * **Direct YouTube Music Integration:** Sign in with your account to access personalized mixes, saved playlists, albums, artists, and search results in real time.
           * **Offline Playback & Local Downloads:** Download tracks and playlists directly to local storage for uninterrupted offline listening with background audio support.
           * **Synchronized Lyrics & Audio Engine:** Real-time synced lyrics view, gapless playback, sleep timer, playback speed/pitch controls, and native Opus decoding (`libopus`).
-          * **Independent Package (`com.poolmusic.beta`):** Installs cleanly alongside any other music clients on your device without signature or package conflicts.
-          * **Automated CI/CD Releases:** Every build is compiled automatically via GitHub Actions with SHA-256 checksum verification and full build logs attached to each release.
 
           ---
 
@@ -119,101 +152,88 @@ jobs:
           1. Open the [**Releases**](../../releases) page of this repository.
           2. Expand the **Assets** section on the latest release.
           3. Download the `PoolMusic-Beta-YYYYMMDD_HHMMSS.apk` file.
-          4. Open the APK on your Android device and allow installation from your browser or file manager if prompted.
-
-          ---
-
-          ## Architecture & Tech Stack
-
-          | Component | Technology |
-          | :--- | :--- |
-          | **UI Framework** | Jetpack Compose & Material Design 3 |
-          | **Architecture** | Kotlin Multiplatform (`:androidApp`, `:shared`, `:opusDecoder`) |
-          | **Audio Decoding** | Media3 / ExoPlayer + Native JNI `libopus` |
-          | **Theme Engine** | Dynamic Material You with Pure Black AMOLED (`#000000`) default |
-          | **CI/CD Pipeline** | GitHub Actions (JDK 21 Temurin + Gradle Automated Releases) |
-
-          ---
-
-          ## Building from Source
-
-          ```bash
-          git clone --recurse-submodules [https://github.com/$](https://github.com/$){{ github.repository }}.git
-          cd PoolMusic-BETA
-
-          chmod +x gradlew
-          ./gradlew :androidApp:assembleFossDebug
-          ```
+          4. Install the APK on your Android device.
           EOF
-          echo "  [OK] Repository README.md generated"
+          echo "  [OK] README.md atualizado"
 
-      - name: "5/7 • Compile PoolMusic Beta APK"
+      - name: "5/6 • Detect Task & Compile PoolMusic Beta APK"
         id: build
         run: |
           echo "============================================================"
-          echo "  STEP 5/7 | COMPILING ANDROID APK (:androidApp)"
+          echo "  STEP 5/6 | COMPILING ANDROID APK"
           echo "============================================================"
           START_SEC=$(date +%s)
-          cd source_repo
           chmod +x gradlew
 
           GRADLE_VER=$(./gradlew --version | grep -m 1 "^Gradle " | awk '{print $2}' | tr -d '\r\n')
           JAVA_VER=$(java -version 2>&1 | head -n 1 | awk -F '"' '{print $2}' | tr -d '\r\n')
 
-          echo "  [..] Running Gradle ${GRADLE_VER} with JDK ${JAVA_VER}..."
-          echo "::group::Detailed Gradle Compilation Output"
+          echo "  [..] Detecting available Debug assemble tasks..."
+          TASKS=$(./gradlew tasks --all --console=plain | grep -oE "[a-zA-Z0-9_:]*assemble[a-zA-Z0-9_]*Debug\b" | sort -u)
+          echo "$TASKS" | sed 's/^/       - /'
+
+          TARGET_TASK=$(echo "$TASKS" | grep -i "androidApp" | grep -i "foss" | grep -i "universal" | head -n 1)
+          [ -z "$TARGET_TASK" ] && TARGET_TASK=$(echo "$TASKS" | grep -i "androidApp" | grep -i "foss" | head -n 1)
+          [ -z "$TARGET_TASK" ] && TARGET_TASK=$(echo "$TASKS" | grep -i "androidApp" | head -n 1)
+          [ -z "$TARGET_TASK" ] && TARGET_TASK=$(echo "$TASKS" | head -n 1)
+
+          if [ -z "$TARGET_TASK" ]; then
+            echo "  [FAIL] No assemble*Debug task found."
+            exit 1
+          fi
+
+          [[ "$TARGET_TASK" != :* ]] && TARGET_TASK=":${TARGET_TASK}"
+
+          echo "  [..] Building ${TARGET_TASK} (Gradle ${GRADLE_VER} / JDK ${JAVA_VER})..."
+          echo "::group::Detailed Gradle Build Output"
           set -o pipefail
-          (./gradlew :androidApp:assembleFossDebug --console=plain || ./gradlew :androidApp:assembleDebug --console=plain) 2>&1 | tee ../raw_gradle.log
+          ./gradlew "${TARGET_TASK}" --console=plain 2>&1 | tee /tmp/raw_gradle.log
           echo "::endgroup::"
 
           END_SEC=$(date +%s)
           DURATION=$((END_SEC - START_SEC))
 
-          APK_SOURCE=$(find androidApp/build/outputs/apk -name "*.apk" | head -n 1)
+          APK_SOURCE=$(find . -path "*/build/outputs/apk/*" -name "*universal*.apk" | head -n 1)
+          [ -z "$APK_SOURCE" ] && APK_SOURCE=$(find . -path "*/build/outputs/apk/*" -name "*arm64*.apk" | head -n 1)
+          [ -z "$APK_SOURCE" ] && APK_SOURCE=$(find . -path "*/build/outputs/apk/*" -name "*.apk" | head -n 1)
+
           if [ -z "$APK_SOURCE" ]; then
-            echo "  [FAIL] No APK found in androidApp/build/outputs/apk"
+            echo "  [FAIL] Build finished but no APK file was found."
             exit 1
           fi
 
           APK_NAME="PoolMusic-Beta-${{ steps.meta.outputs.file_stamp }}.apk"
           LOG_NAME="build-log-${{ steps.meta.outputs.file_stamp }}.txt"
 
-          cp "$APK_SOURCE" "../${APK_NAME}"
+          cp "$APK_SOURCE" "/tmp/${APK_NAME}"
 
-          APK_SIZE=$(du -h "../${APK_NAME}" | cut -f1 | tr -d '\r\n')
-          APK_SHA256=$(sha256sum "../${APK_NAME}" | awk '{print $1}' | tr -d '\r\n')
+          APK_SIZE=$(du -h "/tmp/${APK_NAME}" | cut -f1 | tr -d '\r\n')
+          APK_SHA256=$(sha256sum "/tmp/${APK_NAME}" | awk '{print $1}' | tr -d '\r\n')
 
-          # Create a clean, structured build log file for the release asset
-          cat << EOF > "../${LOG_NAME}"
+          cat << EOF > "/tmp/${LOG_NAME}"
           ====================================================================
             POOLMUSIC BETA — AUTOMATED BUILD REPORT
           ====================================================================
             Build Tag       : ${{ steps.meta.outputs.tag }}
             Build Date      : ${{ steps.meta.outputs.readable_date }}
-            Upstream Commit : ${{ steps.upstream.outputs.sha }} (${{ steps.upstream.outputs.msg }})
+            Repository SHA  : ${{ steps.meta.outputs.sha }} (${{ steps.meta.outputs.msg }})
+            Gradle Task     : ${TARGET_TASK}
             Application ID  : com.poolmusic.beta
+            Launcher Icon   : Blank Pure Black (#000000)
             APK File        : ${APK_NAME} (${APK_SIZE})
             SHA-256         : ${APK_SHA256}
             JDK / Gradle    : Temurin ${JAVA_VER} / Gradle ${GRADLE_VER}
             Total Duration  : ${DURATION}s
           ====================================================================
 
-          [PIPELINE STAGES]
-            [OK] Step 1/7 — Build Metadata & Unique Version Tag
-            [OK] Step 2/7 — Upstream Source & Submodules Checkout
-            [OK] Step 3/7 — JDK 21 & Android SDK Environment Setup
-            [OK] Step 4/7 — PoolMusic Beta Rebranding & Pure Black (#000000) Theme
-            [OK] Step 5/7 — Gradle APK Compilation (${DURATION}s)
-
-          ====================================================================
-            GRADLE EXECUTION LOG
-          ====================================================================
           EOF
-          cat ../raw_gradle.log >> "../${LOG_NAME}"
+          cat /tmp/raw_gradle.log >> "/tmp/${LOG_NAME}"
 
-          echo "  [OK] APK compiled in ${DURATION}s -> ${APK_NAME} (${APK_SIZE})"
+          echo "  [OK] Built ${APK_NAME} (${APK_SIZE}) in ${DURATION}s"
           echo "  [OK] SHA-256: ${APK_SHA256}"
 
+          echo "apk_path=/tmp/${APK_NAME}" >> "$GITHUB_OUTPUT"
+          echo "log_path=/tmp/${LOG_NAME}" >> "$GITHUB_OUTPUT"
           echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
           echo "log_name=${LOG_NAME}" >> "$GITHUB_OUTPUT"
           echo "apk_size=${APK_SIZE}" >> "$GITHUB_OUTPUT"
@@ -221,38 +241,25 @@ jobs:
           echo "gradle_ver=${GRADLE_VER}" >> "$GITHUB_OUTPUT"
           echo "java_ver=${JAVA_VER}" >> "$GITHUB_OUTPUT"
           echo "duration=${DURATION}s" >> "$GITHUB_OUTPUT"
+          echo "task_used=${TARGET_TASK}" >> "$GITHUB_OUTPUT"
 
-      - name: "6/7 • Sync Full Repository Structure"
-        uses: actions/checkout@v4
-        with:
-          path: target_repo
-
-      - name: "6/7 • Commit & Push Rebranded Source"
+      - name: "6/6 • Push Refactored Files & Publish Release"
         run: |
           echo "============================================================"
-          echo "  STEP 6/7 | SYNCING COMPLETE REPOSITORY"
+          echo "  STEP 6/6 | PUSHING REFACTORED REPO & CREATING RELEASE"
           echo "============================================================"
-          find target_repo -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
-          cp -r source_repo/. target_repo/
-
-          cd target_repo
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --staged --quiet; then
-            echo "  [OK] Repository files already up to date"
+            echo "  [OK] Repository already fully refactored"
           else
-            git commit -m "chore: generate complete PoolMusic Beta repository (${{ steps.meta.outputs.tag }})" -q
+            git commit -m "refactor: rebrand entire repository to PoolMusic Beta without icon [skip ci]" -q
             git push -q
-            echo "  [OK] Repository updated and pushed to main"
+            echo "  [OK] Refactored repository files pushed to main"
           fi
 
-      - name: "7/7 • Publish Release & Build Summary"
-        run: |
-          echo "============================================================"
-          echo "  STEP 7/7 | PUBLISHING GITHUB RELEASE"
-          echo "============================================================"
-          cat << 'EOF' > release_notes.md
+          cat << 'EOF' > /tmp/release_notes.md
           ## PoolMusic Beta — Automated Build
 
           * **Build Date & Time:** `${{ steps.meta.outputs.readable_date }}`
@@ -267,40 +274,37 @@ jobs:
           | :--- | :--- |
           | **Application Name** | PoolMusic Beta |
           | **Package ID (`applicationId`)** | `com.poolmusic.beta` |
-          | **Target Module** | `:androidApp` (Kotlin Multiplatform) |
+          | **Launcher Icon** | None (Blank `#000000` tile) |
+          | **Gradle Task Executed** | `${{ steps.build.outputs.task_used }}` |
           | **APK Filename** | `${{ steps.build.outputs.apk_name }}` |
           | **Package Size** | `${{ steps.build.outputs.apk_size }}` |
           | **SHA-256 Checksum** | `${{ steps.build.outputs.apk_sha256 }}` |
           | **Default Theme** | Pure Black AMOLED (`#000000`) |
-          | **Base Upstream Commit** | `${{ steps.upstream.outputs.sha }}` — *${{ steps.upstream.outputs.msg }}* |
+          | **Commit SHA** | `${{ steps.meta.outputs.sha }}` — *${{ steps.meta.outputs.msg }}* |
 
           ---
 
-          ### CI/CD Pipeline Execution Summary
+          ### CI/CD Build Environment
 
-          | Stage | Description | Status |
-          | :--- | :--- | :--- |
-          | **1. Metadata** | Generated unique timestamp tag `${{ steps.meta.outputs.tag }}` | Passed |
-          | **2. Upstream** | Cloned source & native submodules (`${{ steps.upstream.outputs.sha }}`) | Passed |
-          | **3. Toolchain** | Configured Eclipse Temurin JDK `${{ steps.build.outputs.java_ver }}` & Android SDK | Passed |
-          | **4. Rebranding** | Applied `PoolMusic Beta` identity, `com.poolmusic.beta` & `#000000` theme | Passed |
-          | **5. Compilation** | Built `:androidApp` via Gradle `${{ steps.build.outputs.gradle_ver }}` in `${{ steps.build.outputs.duration }}` | Passed |
-          | **6. Repository** | Synced complete project structure to `main` | Passed |
-          | **7. Release** | Published APK & structured build report | Passed |
+          | Parameter | Value |
+          | :--- | :--- |
+          | **Runner OS / Arch** | `${{ runner.os }}` (`${{ runner.arch }}`) |
+          | **JDK Distribution** | Eclipse Temurin `${{ steps.build.outputs.java_ver }}` |
+          | **Gradle Version** | `${{ steps.build.outputs.gradle_ver }}` |
+          | **Total Compilation Time** | `${{ steps.build.outputs.duration }}` |
+          | **Workflow Run** | [`#${{ github.run_id }}`](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) |
 
-          > *The complete formatted build report (`${{ steps.build.outputs.log_name }}`) is attached in the **Assets** section below.*
+          > *The full build report (`${{ steps.build.outputs.log_name }}`) is attached in the **Assets** section below.*
           EOF
 
-          # Also render the visual dashboard directly in the GitHub Actions Run Summary tab
-          cat release_notes.md >> "$GITHUB_STEP_SUMMARY"
-          echo "  [OK] GitHub Actions Summary rendered"
+          cat /tmp/release_notes.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: "7/7 • Upload Release Assets"
+      - name: "6/6 • Upload Release Assets"
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
           name: PoolMusic Beta — ${{ steps.meta.outputs.readable_date }} (Build #${{ github.run_number }})
-          body_path: release_notes.md
+          body_path: /tmp/release_notes.md
           files: |
-            ${{ steps.build.outputs.apk_name }}
-            ${{ steps.build.outputs.log_name }}
+            ${{ steps.build.outputs.apk_path }}
+            ${{ steps.build.outputs.log_path }}
