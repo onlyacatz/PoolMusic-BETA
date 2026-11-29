@@ -1,8 +1,150 @@
-- name: "5/6 • Compile PoolMusic Beta APK"
+name: Build & Publish PoolMusic Beta
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - '**.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-poolmusic:
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+
+    steps:
+      - name: "1/6 • Checkout Repository"
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: "2/6 • Generate Build Metadata"
+        id: meta
+        run: |
+          UTC_TAG=$(date -u +"%Y.%m.%d-%H%M%S")
+          UTC_READABLE=$(date -u +"%Y-%m-%d %H:%M:%S UTC")
+          FILE_STAMP=$(date -u +"%Y%m%d_%H%M%S")
+          SHORT_SHA=$(git rev-parse --short HEAD | tr -d '\r\n')
+          COMMIT_MSG=$(git log -1 --pretty=%s | tr -d '\r\n')
+
+          echo "tag=v${UTC_TAG}-b${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          echo "readable_date=${UTC_READABLE}" >> "$GITHUB_OUTPUT"
+          echo "file_stamp=${FILE_STAMP}" >> "$GITHUB_OUTPUT"
+          echo "sha=${SHORT_SHA}" >> "$GITHUB_OUTPUT"
+          echo "msg=${COMMIT_MSG}" >> "$GITHUB_OUTPUT"
+
+          echo "============================================================"
+          echo "  STEP 2/6 | METADATA READY"
+          echo "  Tag       : v${UTC_TAG}-b${{ github.run_number }}"
+          echo "  Timestamp : ${UTC_READABLE}"
+          echo "============================================================"
+
+      - name: "3/6 • Set Up JDK 21 & Android SDK"
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: "4/6 • Rebrand App Name to PoolMusic Beta & Remove Icon"
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1 || true
+
+          echo "============================================================"
+          echo "  STEP 4/6 | APPLYING SAFE REBRANDING (POOLMUSIC BETA)"
+          echo "============================================================"
+
+          # 1. Trocar nome do aplicativo em todos os arquivos strings.xml (todas as línguas)
+          find . -type f -name "strings.xml" -not -path "./.git*" -exec sed -i \
+            -e 's/>Metrolist</>PoolMusic Beta</g' \
+            -e 's/PoolMusic Beta Beta/PoolMusic Beta/g' {} +
+
+          # 2. Forçar android:label="PoolMusic Beta" diretamente no AndroidManifest.xml
+          find . -type f -name "AndroidManifest.xml" -not -path "./.git*" -exec sed -i \
+            -e 's/android:label="@string\/app_name"/android:label="PoolMusic Beta"/g' \
+            -e 's/android:label="Metrolist"/android:label="PoolMusic Beta"/g' {} +
+          echo "  [OK] Nome do aplicativo alterado para 'PoolMusic Beta'"
+
+          # 3. Trocar textos visíveis "Metrolist" na interface Kotlin (sem quebrar imports/packages)
+          find . -type f -name "*.kt" -not -path "./.git*" -exec sed -i \
+            -e 's/"Metrolist"/"PoolMusic Beta"/g' \
+            -e 's/PoolMusic Beta Beta/PoolMusic Beta/g' {} +
+
+          # 4. Alterar applicationId no androidApp/build.gradle.kts para instalar como app independente
+          if [ -f "androidApp/build.gradle.kts" ]; then
+            sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' androidApp/build.gradle.kts
+            echo "  [OK] applicationId definido como 'com.poolmusic.beta'"
+          fi
+
+          # 5. Ativar tema Pure Black AMOLED (#000000) por padrão
+          find . -type f -name "*.kt" -not -path "./.git*" -exec sed -i 's/PureBlackKey, defaultValue = false/PureBlackKey, defaultValue = true/g' {} +
+          echo "  [OK] Tema Pure Black AMOLED (#000000) ativado por padrão"
+
+          # 6. Remover ícone do launcher sem quebrar referências XML (cria drawable #000000 válido)
+          find . -type d -name "drawable" -not -path "./.git*" | while read -r res_drawable; do
+            cat << 'EOF' > "${res_drawable}/ic_launcher_blank.xml"
+          <?xml version="1.0" encoding="utf-8"?>
+          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+              <solid android:color="#000000" />
+          </shape>
+          EOF
+          done
+
+          find . -type f -name "AndroidManifest.xml" -not -path "./.git*" -exec sed -i \
+            -e 's|@mipmap/ic_launcher_round|@drawable/ic_launcher_blank|g' \
+            -e 's|@mipmap/ic_launcher|@drawable/ic_launcher_blank|g' {} +
+          echo "  [OK] Ícone do launcher removido (substituído por bloco preto puro #000000)"
+
+          # 7. Gerar README.md do PoolMusic Beta
+          cat << 'EOF' > README.md
+          <div align="center">
+
+          # PoolMusic Beta
+
+          **A Pure Black (`#000000`) AMOLED Android music client with direct YouTube Music integration, synchronized lyrics, and offline playback.**
+
+          [![Automated Build](https://img.shields.io/github/actions/workflow/status/${{ github.repository }}/build-poolmusic-beta.yml?style=for-the-badge&label=CI%20Build&color=000000)](../../actions)
+          [![Latest Release](https://img.shields.io/github/v/release/${{ github.repository }}?style=for-the-badge&label=Release&color=FF0033)](../../releases/latest)
+          [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-000000?style=for-the-badge&logo=android&logoColor=white)](#)
+          [![Theme](https://img.shields.io/badge/Theme-Pure%20Black%20AMOLED-000000?style=for-the-badge)](#)
+
+          </div>
+
+          ---
+
+          ## Overview
+
+          **PoolMusic Beta** is an open-source, Jetpack Compose Material 3 Android music player engineered around a true **Pure Black (`#000000`)** interface for OLED/AMOLED displays. Built on a modern Kotlin Multiplatform architecture, it connects directly to YouTube Music for seamless streaming while providing local caching and offline downloads without bloat.
+
+          ---
+
+          ## Key Features
+
+          * **True Pure Black (`#000000`) Interface:** Zero-gray AMOLED surfaces across the player, library, navigation bars, and modals to maximize contrast and battery efficiency.
+          * **Minimalist Iconless Launcher:** Blank `#000000` launcher tile for clean, distraction-free home screens.
+          * **Direct YouTube Music Integration:** Sign in with your account to access personalized mixes, saved playlists, albums, artists, and search results in real time.
+          * **Offline Playback & Local Downloads:** Download tracks and playlists directly to local storage for uninterrupted offline listening with background audio support.
+          * **Synchronized Lyrics & Audio Engine:** Real-time synced lyrics view, gapless playback, sleep timer, playback speed/pitch controls, and native Opus decoding (`libopus`).
+
+          ---
+
+          ## Installation
+
+          1. Open the [**Releases**](../../releases) page of this repository.
+          2. Expand the **Assets** section on the latest release.
+          3. Download the `PoolMusic-Beta-YYYYMMDD_HHMMSS.apk` file.
+          4. Install the APK on your Android device.
+          EOF
+          echo "  [OK] README.md atualizado"
+
+      - name: "5/6 • Compile PoolMusic Beta APK"
         id: build
         run: |
           echo "============================================================"
-          echo "  STEP 5/6 | COMPILING ANDROID APK"
+          echo "  STEP 5/6 | COMPILING ANDROID APK (:androidApp:assembleDebug)"
           echo "============================================================"
           START_SEC=$(date +%s)
           chmod +x gradlew
@@ -69,3 +211,69 @@
           echo "java_ver=${JAVA_VER}" >> "$GITHUB_OUTPUT"
           echo "duration=${DURATION}s" >> "$GITHUB_OUTPUT"
           echo "task_used=${TARGET_TASK}" >> "$GITHUB_OUTPUT"
+
+      - name: "6/6 • Push Changes & Publish Release"
+        run: |
+          echo "============================================================"
+          echo "  STEP 6/6 | SAVING REPO CHANGES & PUBLISHING RELEASE"
+          echo "============================================================"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "  [OK] Repository already up to date"
+          else
+            git commit -m "chore: update app branding to PoolMusic Beta [skip ci]" -q
+            git push -q
+            echo "  [OK] Changes pushed to main"
+          fi
+
+          cat << 'EOF' > /tmp/release_notes.md
+          ## PoolMusic Beta — Automated Build
+
+          * **Build Date & Time:** `${{ steps.meta.outputs.readable_date }}`
+          * **Build Number:** `#${{ github.run_number }}`
+          * **Release Tag:** `${{ steps.meta.outputs.tag }}`
+
+          ---
+
+          ### Technical Package Specifications
+
+          | Specification | Details |
+          | :--- | :--- |
+          | **Application Name** | PoolMusic Beta |
+          | **Package ID (`applicationId`)** | `com.poolmusic.beta` |
+          | **Launcher Icon** | None (Blank `#000000` tile) |
+          | **Gradle Task Executed** | `${{ steps.build.outputs.task_used }}` |
+          | **APK Filename** | `${{ steps.build.outputs.apk_name }}` |
+          | **Package Size** | `${{ steps.build.outputs.apk_size }}` |
+          | **SHA-256 Checksum** | `${{ steps.build.outputs.apk_sha256 }}` |
+          | **Default Theme** | Pure Black AMOLED (`#000000`) |
+          | **Commit SHA** | `${{ steps.meta.outputs.sha }}` — *${{ steps.meta.outputs.msg }}* |
+
+          ---
+
+          ### CI/CD Build Environment
+
+          | Parameter | Value |
+          | :--- | :--- |
+          | **Runner OS / Arch** | `${{ runner.os }}` (`${{ runner.arch }}`) |
+          | **JDK Distribution** | Eclipse Temurin `${{ steps.build.outputs.java_ver }}` |
+          | **Gradle Version** | `${{ steps.build.outputs.gradle_ver }}` |
+          | **Total Compilation Time** | `${{ steps.build.outputs.duration }}` |
+          | **Workflow Run** | [`#${{ github.run_id }}`](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) |
+
+          > *The full build report (`${{ steps.build.outputs.log_name }}`) is attached in the **Assets** section below.*
+          EOF
+
+          cat /tmp/release_notes.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: "6/6 • Upload Release Assets"
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: PoolMusic Beta — ${{ steps.meta.outputs.readable_date }} (Build #${{ github.run_number }})
+          body_path: /tmp/release_notes.md
+          files: |
+            ${{ steps.build.outputs.apk_path }}
+            ${{ steps.build.outputs.log_path }}
