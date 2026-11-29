@@ -30,8 +30,8 @@ jobs:
         id: upstream
         run: |
           git clone --depth 1 --recurse-submodules https://github.com/mostafaalagamy/Metrolist.git source_repo
-          if [ ! -d "source_repo/app" ]; then
-            echo "Directory structure in cloned repo:"
+          if [ ! -d "source_repo/androidApp" ]; then
+            echo "Expected androidApp directory not found:"
             ls -la source_repo
             exit 1
           fi
@@ -39,7 +39,8 @@ jobs:
           UPSTREAM_MSG=$(git -C source_repo log -1 --pretty=%s)
           echo "sha=${UPSTREAM_SHA}" >> $GITHUB_OUTPUT
           echo "msg=${UPSTREAM_MSG}" >> $GITHUB_OUTPUT
-          rm -rf source_repo/.git
+          # Remove .git metadata (including submodule .git files) so all files commit cleanly
+          find source_repo -name ".git*" -maxdepth 4 -exec rm -rf {} + 2>/dev/null || true
 
       - name: Set Up JDK 21
         uses: actions/setup-java@v4
@@ -47,24 +48,25 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Accept Android SDK Licenses
-        run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1 || true
+      - name: Accept Android SDK Licenses & Ensure NDK/CMake
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1 || true
 
       - name: Rebrand to PoolMusic Beta & Enforce Pure Black Theme
         run: |
           cd source_repo
 
-          # 1. Update app name across all localized strings.xml resources safely
+          # 1. Update app name across all localized strings.xml resources (androidApp & shared)
           find . -type f -name "strings.xml" -exec sed -i 's/>Metrolist</>PoolMusic Beta</g' {} +
 
-          # 2. Update Gradle root project name if settings.gradle.kts exists
+          # 2. Update Gradle root project name
           if [ -f "settings.gradle.kts" ]; then
             sed -i 's/rootProject.name = "Metrolist"/rootProject.name = "PoolMusicBeta"/g' settings.gradle.kts
           fi
 
-          # 3. Set independent Android package identifier in app/build.gradle.kts
-          if [ -f "app/build.gradle.kts" ]; then
-            sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' app/build.gradle.kts
+          # 3. Set independent Android package identifier in androidApp/build.gradle.kts
+          if [ -f "androidApp/build.gradle.kts" ]; then
+            sed -i 's/applicationId = "com.metrolist.music"/applicationId = "com.poolmusic.beta"/g' androidApp/build.gradle.kts
           fi
 
           # 4. Enable Pure Black AMOLED (#000000) by default across Kotlin sources
@@ -77,7 +79,7 @@ jobs:
           cat << 'EOF' > README.md
           # PoolMusic Beta
 
-          Automated Android music client built with Jetpack Compose Material 3, featuring a **Pure Black (`#000000`) AMOLED** default theme, direct YouTube Music account integration, synchronized lyrics, and local offline caching/downloads.
+          Automated Android music client built with Kotlin Multiplatform & Jetpack Compose Material 3, featuring a **Pure Black (`#000000`) AMOLED** default theme, direct YouTube Music account integration, synchronized lyrics, and local offline caching/downloads.
 
           ## Features
           * **Pure Black AMOLED Interface:** True `#000000` background enabled out of the box.
@@ -99,12 +101,17 @@ jobs:
           GRADLE_VER=$(./gradlew --version | grep "Gradle " | awk '{print $2}')
 
           set -o pipefail
-          (./gradlew assembleFossDebug --info || ./gradlew assembleDebug --info) 2>&1 | tee ../build.log
+          (./gradlew :androidApp:assembleFossDebug --info || ./gradlew :androidApp:assembleDebug --info) 2>&1 | tee ../build.log
 
           END_SEC=$(date +%s)
           DURATION=$((END_SEC - START_SEC))
 
-          APK_SOURCE=$(find app/build/outputs/apk -name "*.apk" | head -n 1)
+          APK_SOURCE=$(find androidApp/build/outputs/apk -name "*.apk" | head -n 1)
+          if [ -z "$APK_SOURCE" ]; then
+            echo "No APK found in androidApp/build/outputs/apk"
+            exit 1
+          fi
+
           APK_NAME="PoolMusic-Beta-${{ steps.meta.outputs.file_stamp }}.apk"
           LOG_NAME="build-log-${{ steps.meta.outputs.file_stamp }}.txt"
 
@@ -142,6 +149,7 @@ jobs:
           | :--- | :--- |
           | **Application Name** | PoolMusic Beta |
           | **Package ID (`applicationId`)** | `com.poolmusic.beta` |
+          | **Target Module** | `:androidApp` (Kotlin Multiplatform) |
           | **APK Filename** | `${{ steps.build.outputs.apk_name }}` |
           | **Package Size** | `${{ steps.build.outputs.apk_size }}` |
           | **SHA-256 Checksum** | `${{ steps.build.outputs.apk_sha256 }}` |
